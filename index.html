@@ -511,9 +511,10 @@ body.hide-nav .promo{transform:translateY(-100%)}
   }
   /* the film follows the scroll position, eased so it glides instead of jumping */
   function tick(){
-    cur += (target - cur) * .14;
-    if (Math.abs(target - cur) < .002) cur = target;
-    if (vid.readyState >= 1 && Math.abs(vid.currentTime - cur) > .02) vid.currentTime = cur;
+    cur += (target - cur) * .07;
+    if (Math.abs(target - cur) < .001) cur = target;
+    /* only ask for a new frame once the previous one is decoded, so seeks never pile up */
+    if (vid.readyState >= 1 && !vid.seeking && Math.abs(vid.currentTime - cur) > .02) vid.currentTime = cur;
     var k = 0; for (var i = 0; i < STEPS.length; i++) if (cur >= STEPS[i].t) k = i;
     showStep(k);
     bars.forEach(function(b, j){ var a = STEPS[j].t, z = j < STEPS.length - 1 ? STEPS[j + 1].t : END; b.querySelector('i').style.setProperty('--f', Math.max(0, Math.min(1, (cur - a) / (z - a)))); });
@@ -521,7 +522,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
     $('#hscroll').style.opacity = cur > .4 ? 0 : 1;
     requestAnimationFrame(tick);
   }
-  var heroST = ScrollTrigger.create({ trigger: '#hero', start: 'top top', end: '+=420%', pin: true, onUpdate: function(st){ target = st.progress * (dur - .05); } });
+  var heroST = ScrollTrigger.create({ trigger: '#hero', start: 'top top', end: '+=900%', pin: true, onUpdate: function(st){ target = st.progress * (dur - .05); } });
   $('#hskip').addEventListener('click', function(){ lenis ? lenis.scrollTo(heroST.end - innerHeight * .1, { duration: 2 }) : window.scrollTo(0, heroST.end); });
   requestAnimationFrame(tick);
   gsap.from('#hmedia', { clipPath: 'inset(8% 8% 8% 8%)', duration: 1.6, ease: 'expo.out' });
