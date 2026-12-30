@@ -73,9 +73,9 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .hero__area span{padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);font-weight:600;font-size:13px}
 
 /* ---------- ABOUT ---------- */
-.about__content{background:#fff;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,5vw,90px);padding:120px max(var(--pad),calc((100% - var(--max)) / 2 + var(--pad))) 50px;}
+.about__content{background:#fff;display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:clamp(30px,5vw,90px);padding:120px max(var(--pad),calc((100% - var(--max)) / 2 + var(--pad))) 50px;}
 .about__content h2{font-size:clamp(34px,4vw,62px);font-weight:600;letter-spacing:-.03em;line-height:1;margin-top:16px}
-.about__content p{margin-top:18px;font-size:16px;color:var(--ink2);max-width:52ch}
+.about__content p{margin-top:22px;font-size:clamp(18px,1.45vw,22px);color:#000;line-height:1.55;max-width:52ch}
 .about__content .ph{height:min(68vh,640px)}
 .about__stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid var(--line)}
 .about__stats div{padding:18px 12px 0 0}
@@ -128,28 +128,15 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .real__head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,70px)}
 .real__head p{max-width:40ch;color:var(--ink2)}
 .rcards{position:relative}
-.rcard{position:sticky;top:clamp(110px,14vh,140px);height:min(74vh,700px);margin-bottom:6vh;border-radius:8px;overflow:hidden;background:var(--navy);color:#fff;display:grid;grid-template-columns:1.25fr .75fr;transform-origin:50% 0;will-change:transform}
+.rcard{position:sticky;top:clamp(110px,14vh,140px);height:min(74vh,700px);margin-bottom:6vh;border-radius:8px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 0 0 1px var(--line),0 12px 40px #3924120a;display:grid;grid-template-columns:1.25fr .75fr;transform-origin:50% 0;will-change:transform}
 .rcard:last-child{margin-bottom:0}
 .rcard__img{position:relative;overflow:hidden;display:flex;padding:14px}
-.rcard__img .ph{flex:1;background:rgba(255,255,255,.08);color:#fff}
-.rcard__img .ph small{color:rgba(255,255,255,.7)}
-.rcard:nth-child(3) .rcard__img .ph,.rcard:nth-child(5) .rcard__img .ph{background:rgba(64,43,32,.06);color:var(--navy)}
-.rcard:nth-child(3) .rcard__img .ph small,.rcard:nth-child(5) .rcard__img .ph small{color:var(--ink2)}
+
 .rcard__txt{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3vw,44px)}
-.rcard__txt small{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--sand)}
+.rcard__txt small{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
 .rcard__txt h3{font-size:clamp(30px,3.2vw,52px);font-weight:600;letter-spacing:-.03em;line-height:1;margin-top:12px}
-.rcard__txt p{color:rgba(255,255,255,.8);margin-top:14px}
-.rcard__n{font-size:clamp(60px,7vw,110px);font-weight:600;letter-spacing:-.03em;line-height:.8;color:rgba(255,255,255,.18)}
-.rcard:nth-child(2){background:var(--blue)}
-.rcard:nth-child(3){background:var(--sand-l);color:var(--ink)}
-.rcard:nth-child(3) .rcard__txt p{color:var(--ink2)}
-.rcard:nth-child(3) .rcard__txt small{color:var(--blue)}
-.rcard:nth-child(3) .rcard__n{color:rgba(64,43,32,.15)}
-.rcard:nth-child(4){background:var(--navy2)}
-.rcard:nth-child(5){background:#fff;color:var(--ink);box-shadow:0 0 0 1px var(--line)}
-.rcard:nth-child(5) .rcard__txt p{color:var(--ink2)}
-.rcard:nth-child(5) .rcard__txt small{color:var(--blue)}
-.rcard:nth-child(5) .rcard__n{color:rgba(64,43,32,.12)}
+.rcard__txt p{color:var(--ink2);margin-top:14px}
+.rcard__n{font-size:clamp(60px,7vw,110px);font-weight:600;letter-spacing:-.03em;line-height:.8;color:#d9d0c7}
 
 /* ---------- REVIEWS ---------- */
 .reviews{padding:clamp(90px,10vw,150px) 0;background:var(--navy);color:#fff;overflow:hidden}
@@ -230,7 +217,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
   .about__words div{font-size:17vw}
   .frow,.fgrid{grid-template-columns:1fr}
   .anno--tr,.anno--br{display:none}
-  .about__content p:nth-of-type(2){display:none}
+
   .roller__arm{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -266,7 +253,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
       <div class="about__content">
         <div>
           <span class="eyebrow">Poznaj naszą firmę</span>
-          <h2>Zespół zajmujący się projektem i realizacją</h2>
+          <h2>Zespół zajmujący się<br> projektem i realizacją</h2>
           <p>Jesteśmy firmą specjalizującą się w projektowaniu wnętrz oraz kompleksowej realizacji wymarzonych przestrzeni życiowych i biurowych. Łączymy kreatywność, zaawansowane rozwiązania projektowe i profesjonalną realizację.</p>
           <p>W 2022 roku narodziła się firma M-Group Invest, ale jej korzenie sięgają roku 2012/2013. Nasz zespół zawsze słucha Twoich pomysłów i pomaga Ci je zrealizować.</p>
         </div>
@@ -288,7 +275,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
           </div>
 
         </div>
-        <div class="opanel" style="--pc:#765641;--tc:#fff;--sc:#dfceba">
+        <div class="opanel" style="--pc:#765641;--tc:#fff;--sc:#fff">
           <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#402b20"/></svg></div>
             <div class="swatch__in"><small>01 — PROJEKT</small><h3>Wykonanie projektu wnętrza</h3><p>Tworzymy niepowtarzalne wnętrza, które inspirują, relaksują i spełniają funkcjonalne wymagania.</p><a href="#kontakt" class="btn btn--white">Zapytaj o projekt <svg><use href="#arr"/></svg></a></div>
           </div>
@@ -306,7 +293,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
           </div>
           <div class="opanel__photo"><div class="photo-slot" aria-hidden="true"></div><span class="opanel__num">03</span></div>
         </div>
-        <div class="opanel" style="--pc:#402b20;--tc:#fff;--sc:#dfceba">
+        <div class="opanel" style="--pc:#402b20;--tc:#fff;--sc:#fff">
           <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#765641"/></svg></div>
             <div class="swatch__in"><small>04 — ELEWACJE</small><h3>Ocieplenia i elewacje</h3><p>Kompleksowe ocieplanie i wykańczanie elewacji. Twój dom zyska wyższą wartość, nowoczesny wygląd i lepszą izolację.</p><a href="#kontakt" class="btn btn--white">Zapytaj o elewację <svg><use href="#arr"/></svg></a></div>
           </div>

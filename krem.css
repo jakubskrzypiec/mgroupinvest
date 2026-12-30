@@ -4,7 +4,7 @@
 @font-face{font-family:"Inter Tight";font-weight:700;font-display:swap;src:url(fonts/700.ttf) format("truetype")}
 @font-face{font-family:"Inter Tight";font-weight:800;font-display:swap;src:url(fonts/800.ttf) format("truetype")}
 :root{--white:#fcfaf7;--paper:#f4efe9}
-.nav,.about__content,.real,.socials,.rcard:nth-child(5){background:var(--white)}
+.nav,.about__content,.real,.socials{background:var(--white)}
 .nav__logo img{filter:brightness(0) saturate(100%) invert(16%) sepia(24%) saturate(890%) hue-rotate(337deg)}
 .nav__links{gap:clamp(16px,2.1vw,38px)}
 body :is(h1,h2,h3,h4),body #steps h3,body #form h3,body .plans .info h3{
@@ -28,7 +28,7 @@ body .swatch__in h3{font-size:clamp(27px,3.2vw,56px)}
 body .rcard__txt h3{font-size:clamp(26px,2.65vw,44px)}
 body .plans .info h3{font-size:clamp(28px,2.45vw,40px)}
 body #steps h3,body #form h3{font-size:clamp(23px,2vw,32px)}
-.swatch__in small{color:inherit}
+.swatch__in small{color:var(--sc,var(--ink))}
 .static .offer__pin,.static .otrack,.static .opanel{display:block;width:100%;height:auto}
 .static .opanel{padding-block:26px}
 .static .swatch__paint,.static .opanel__photo{clip-path:none}
@@ -64,7 +64,7 @@ body main :is(h1,h2,h3),.foot h4{font-weight:700!important;letter-spacing:-.026e
 body main .hero h1{font-weight:800!important}
 .photo-slot{background:#eeeae4;border-radius:8px}
 .rcard .photo-slot{background:#96897c24}
-.rcard:nth-child(1) .photo-slot,.rcard:nth-child(2) .photo-slot,.rcard:nth-child(4) .photo-slot{background:#ffffff10}
+
 .srow{padding:clamp(38px,6vw,94px) 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
 .srow a{display:grid;place-items:center;perspective:900px;min-height:96px;font-size:clamp(21px,2.4vw,48px);font-weight:700;letter-spacing:-.04em;text-transform:uppercase;line-height:1}
 .srow a+a{border-left:1px solid var(--line)}
@@ -82,7 +82,7 @@ body main .hero h1{font-weight:800!important}
 #pakiety .info{
  transform:translate3d(var(--x,0px),var(--y,0px),var(--z,0px)) rotateY(var(--turn,0deg)) rotateX(calc(var(--tilt,0)*1deg)) rotateY(calc(var(--lean,0)*1deg));
  transition:box-shadow .3s;
- background:radial-gradient(circle at var(--light-x,50%) var(--light-y,0%),#fff,transparent 58%),linear-gradient(150deg,#faf9f7,#ede8e1);
+ background:radial-gradient(ellipse at var(--light-x,50%) var(--light-y,0%),var(--glow),transparent 72%),linear-gradient(145deg,var(--light),var(--dark));
  box-shadow:inset 0 1px 0 white,0 8px 18px #3a231508;
 }
 #pakiety .info:hover{box-shadow:0 15px 32px #49342217}
@@ -92,3 +92,8 @@ body main .hero h1{font-weight:800!important}
 
 
 #pakiety .plans{position:relative}
+
+.about__content>div:first-child{container-type:inline-size}
+body main .about__content h2{font-size:min(8.1cqw,52px);line-height:1.08;text-wrap:nowrap}
+.about__content .eyebrow{display:flex}
+.rcard .photo-slot{background:#f4f2ef}

@@ -111,3 +111,14 @@
 #pakiety .info h3{margin-top:0}
 @media(min-width:1101px){#pakiety .info{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0}#pakiety .info p{min-height:0}}
 @media(max-width:600px){#wycena{padding-top:32px}.quote{gap:16px}.model{width:100%}.layout-label{font-size:14px}.flat{margin:8px auto}.legend{padding-top:8px}#wizard{padding:18px}#steps{margin:16px 0}#steps h3{margin-bottom:12px}}
+
+#pakiety .info:nth-child(1){--glow:#ffffffd9;--light:#f5eee4;--dark:#e9ddce}
+#pakiety .info:nth-child(2){--glow:#fffcf6ad;--light:#deddd8;--dark:#c6c3bd}
+#pakiety .info:nth-child(3){--glow:#fff1db99;--light:#e4cdb0;--dark:#cda986}
+#pakiety .info:nth-child(4){--glow:#b890715c;--light:#684b3b;--dark:#37251e;color:#fffaf4;border-color:#604638;box-shadow:inset 0 1px 0 #ffffff30}
+#pakiety .info p{color:#44382f}
+#pakiety .info li{border-color:#49372b33}
+#pakiety .info:nth-child(4) p{color:#f5e9dd}
+#pakiety .info:nth-child(4) li{border-color:#ffffff40}
+#pakiety .info:nth-child(4) .btn{background:#faf4ea;color:#37251e}
+#pakiety .info:nth-child(4) .btn:hover{color:white}
