@@ -6,7 +6,7 @@
 <title>M-Group Invest — od projektu do realizacji</title>
 <meta name="description" content="M-Group Invest — firma budowlana i biuro projektowe. Projekty wnętrz, wykończenia, adaptacje poddaszy, ocieplenia i elewacje. Zakopane, Nowy Targ, Rabka-Zdrój, Myślenice.">
 <link rel="icon" href="img/logo.png">
-<link rel="preload" href="fonts/900.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/800.ttf" as="font" type="font/ttf" crossorigin>
 <style>
 :root{
   --white:#fff; --paper:#F5F3EF; --navy:#402b20; --navy2:#2b1f19; --blue:#765641; --blue-l:#e6e1d9;
@@ -195,17 +195,6 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .ct-line span{color:var(--ink2);font-weight:500}
 
 /* ---------- SOCIALS ---------- */
-.socials{border-top:1px solid var(--line)}
-.srow{display:grid;grid-template-columns:repeat(3,1fr)}
-.srow a{position:relative;display:flex;justify-content:space-between;align-items:center;padding:clamp(28px,4vw,54px) var(--pad);border-right:1px solid var(--line);font-size:clamp(26px,3.2vw,50px);font-weight:600;letter-spacing:-.025em;overflow:hidden;isolation:isolate;transition:color .45s var(--ease)}
-.srow a:last-child{border-right:0}
-.srow a::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--blue);transform:translateY(101%);transition:transform .55s var(--ease)}
-.srow a:hover{color:#fff}
-.srow a:hover::before{transform:translateY(0)}
-.srow a small{display:block;font-size:13px;font-weight:600;letter-spacing:0;color:inherit;opacity:.7}
-.srow a svg{width:30px;height:30px;transition:transform .45s var(--ease)}
-.srow a:hover svg{transform:rotate(-45deg)}
-
 /* ---------- FOOTER ---------- */
 .foot{background:var(--navy2);color:#fff;padding:clamp(60px,7vw,90px) 0 26px}
 .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px}
@@ -239,8 +228,6 @@ body.hide-nav .promo{transform:translateY(-100%)}
   .promo{font-size:12px}
   .about__stats{grid-template-columns:1fr 1fr 1fr}
   .about__words div{font-size:17vw}
-  .srow{grid-template-columns:1fr}
-  .srow a{border-right:0;border-bottom:1px solid var(--line)}
   .frow,.fgrid{grid-template-columns:1fr}
   .anno--tr,.anno--br{display:none}
   .about__content p:nth-of-type(2){display:none}
@@ -283,7 +270,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
           <p>Jesteśmy firmą specjalizującą się w projektowaniu wnętrz oraz kompleksowej realizacji wymarzonych przestrzeni życiowych i biurowych. Łączymy kreatywność, zaawansowane rozwiązania projektowe i profesjonalną realizację.</p>
           <p>W 2022 roku narodziła się firma M-Group Invest, ale jej korzenie sięgają roku 2012/2013. Nasz zespół zawsze słucha Twoich pomysłów i pomaga Ci je zrealizować.</p>
         </div>
-        <img class="interior" loading="lazy" src="img/22.webp" alt="">
+        <div class="photo-slot" aria-hidden="true"></div>
       </div>
   </section>
 
@@ -305,25 +292,25 @@ body.hide-nav .promo{transform:translateY(-100%)}
           <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#402b20"/></svg></div>
             <div class="swatch__in"><small>01 — PROJEKT</small><h3>Wykonanie projektu wnętrza</h3><p>Tworzymy niepowtarzalne wnętrza, które inspirują, relaksują i spełniają funkcjonalne wymagania.</p><a href="#kontakt" class="btn btn--white">Zapytaj o projekt <svg><use href="#arr"/></svg></a></div>
           </div>
-          <div class="opanel__photo"><img class="interior" loading="lazy" src="img/26.webp" alt=""><span class="opanel__num">01</span></div>
+          <div class="opanel__photo"><div class="photo-slot" aria-hidden="true"></div><span class="opanel__num">01</span></div>
         </div>
         <div class="opanel" style="--pc:#dfceba">
           <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#402b20"/></svg></div>
             <div class="swatch__in"><small>02 — WNĘTRZA</small><h3>Realizacja i wykończenie</h3><p>Dzięki kompleksowemu wykańczaniu wnętrz nie musisz się martwić żadnym etapem remontu. Zapewniamy eleganckie i funkcjonalne wnętrza.</p><a href="#kontakt" class="btn">Zapytaj o wykończenie <svg><use href="#arr"/></svg></a></div>
           </div>
-          <div class="opanel__photo"><img class="interior" loading="lazy" src="img/9.webp" alt=""><span class="opanel__num">02</span></div>
+          <div class="opanel__photo"><div class="photo-slot" aria-hidden="true"></div><span class="opanel__num">02</span></div>
         </div>
         <div class="opanel" style="--pc:#e6e1d9">
           <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#402b20"/></svg></div>
             <div class="swatch__in"><small>03 — PODDASZA</small><h3>Adaptacje poddaszy</h3><p>Lepsza izolacja termiczna i akustyczna poddasza — kompleksowe rozwiązania z wykorzystaniem wełny mineralnej.</p><a href="#kontakt" class="btn">Zapytaj o poddasze <svg><use href="#arr"/></svg></a></div>
           </div>
-          <div class="opanel__photo"><img class="interior" loading="lazy" src="img/13.webp" alt=""><span class="opanel__num">03</span></div>
+          <div class="opanel__photo"><div class="photo-slot" aria-hidden="true"></div><span class="opanel__num">03</span></div>
         </div>
         <div class="opanel" style="--pc:#402b20;--tc:#fff;--sc:#dfceba">
           <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#765641"/></svg></div>
             <div class="swatch__in"><small>04 — ELEWACJE</small><h3>Ocieplenia i elewacje</h3><p>Kompleksowe ocieplanie i wykańczanie elewacji. Twój dom zyska wyższą wartość, nowoczesny wygląd i lepszą izolację.</p><a href="#kontakt" class="btn btn--white">Zapytaj o elewację <svg><use href="#arr"/></svg></a></div>
           </div>
-          <div class="opanel__photo"><img class="interior" loading="lazy" src="img/7.webp" alt=""><span class="opanel__num">04</span></div>
+          <div class="opanel__photo"><div class="photo-slot" aria-hidden="true"></div><span class="opanel__num">04</span></div>
         </div>
       </div>
       <div class="oprog"><i id="oprog"></i></div>
@@ -333,13 +320,13 @@ body.hide-nav .promo{transform:translateY(-100%)}
   <!-- REALIZATIONS -->
   <section class="real" id="realizacje">
     <div class="wrap">
-      <div class="real__head"><div><span class="eyebrow">Realizacje · zdjęcia poglądowe</span><h2 class="h2" style="margin-top:18px">Inspiracje dla Twojego projektu</h2></div><p>Mieszkania, apartamenty i domy jednorodzinne — od łazienek, przez salony, po elewacje.</p></div>
+      <div class="real__head"><div><span class="eyebrow">Realizacje</span><h2 class="h2" style="margin-top:18px">Inspiracje dla Twojego projektu</h2></div><p>Mieszkania, apartamenty i domy jednorodzinne — od łazienek, przez salony, po elewacje.</p></div>
       <div class="rcards">
-        <article class="rcard"><div class="rcard__img"><img class="interior" loading="lazy" src="img/17.webp" alt=""></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Salon z kominkiem</h3><p>Jasny tynk, naturalne drewno i symetryczne przeszklenia po obu stronach kominka.</p></div><span class="rcard__n">01</span></div></article>
-        <article class="rcard"><div class="rcard__img"><img class="interior" loading="lazy" src="img/18.webp" alt=""></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Łazienka z oknem</h3><p>Szare płytki, zabudowa umywalki i wanna w świetle dziennym.</p></div><span class="rcard__n">02</span></div></article>
-        <article class="rcard"><div class="rcard__img"><img class="interior" loading="lazy" src="img/27.webp" alt=""></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Sypialnia w szarościach</h3><p>Miękkie tkaniny i jasne ściany na tle ciemnej stolarki okiennej.</p></div><span class="rcard__n">03</span></div></article>
-        <article class="rcard"><div class="rcard__img"><img class="interior" loading="lazy" src="img/2.webp" alt=""></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Otwarta jadalnia</h3><p>Drewniane panele wyznaczają granicę między jadalnią a salonem.</p></div><span class="rcard__n">04</span></div></article>
-        <article class="rcard"><div class="rcard__img"><img class="interior" loading="lazy" src="img/28.webp" alt=""></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Dom po zmroku</h3><p>Pionowe lamele i ciepłe światło podkreślają bryłę budynku.</p></div><span class="rcard__n">05</span></div></article>
+        <article class="rcard"><div class="rcard__img"><div class="photo-slot" aria-hidden="true"></div></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Salon z kominkiem</h3><p>Jasny tynk, naturalne drewno i symetryczne przeszklenia po obu stronach kominka.</p></div><span class="rcard__n">01</span></div></article>
+        <article class="rcard"><div class="rcard__img"><div class="photo-slot" aria-hidden="true"></div></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Łazienka z oknem</h3><p>Szare płytki, zabudowa umywalki i wanna w świetle dziennym.</p></div><span class="rcard__n">02</span></div></article>
+        <article class="rcard"><div class="rcard__img"><div class="photo-slot" aria-hidden="true"></div></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Sypialnia w szarościach</h3><p>Miękkie tkaniny i jasne ściany na tle ciemnej stolarki okiennej.</p></div><span class="rcard__n">03</span></div></article>
+        <article class="rcard"><div class="rcard__img"><div class="photo-slot" aria-hidden="true"></div></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Otwarta jadalnia</h3><p>Drewniane panele wyznaczają granicę między jadalnią a salonem.</p></div><span class="rcard__n">04</span></div></article>
+        <article class="rcard"><div class="rcard__img"><div class="photo-slot" aria-hidden="true"></div></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Dom po zmroku</h3><p>Pionowe lamele i ciepłe światło podkreślają bryłę budynku.</p></div><span class="rcard__n">05</span></div></article>
       </div>
     </div>
   </section>
@@ -421,9 +408,9 @@ body.hide-nav .promo{transform:translateY(-100%)}
   <!-- SOCIALS -->
   <section class="socials" aria-label="Media społecznościowe">
     <div class="srow">
-      <a href="https://www.facebook.com/RemontWykonczeniaWnetrzElewacjeOciepleniaPoddasza" target="_blank" rel="noopener"><span><small>Zobacz nas na</small>Facebook</span><svg><use href="#arr"/></svg></a>
-      <a href="https://www.instagram.com/mgroupinvest/" target="_blank" rel="noopener"><span><small>Zobacz nas na</small>Instagram</span><svg><use href="#arr"/></svg></a>
-      <a href="https://www.tiktok.com/@mgroupinvest" target="_blank" rel="noopener"><span><small>Zobacz nas na</small>TikTok</span><svg><use href="#arr"/></svg></a>
+      <a href="https://www.facebook.com/RemontWykonczeniaWnetrzElewacjeOciepleniaPoddasza" target="_blank" rel="noopener"><span class="social-turn"><span><svg aria-hidden="true" fill="currentColor" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16"/><path fill="var(--white)" d="M18.5 32V20H22l.7-4.5h-4.2v-3c0-1.3.6-2.5 2.6-2.5H23V6.2C22 6 20.8 6 19.5 6c-4 0-6 2.4-6 6.4v3.1H10V20h3.5v12Z"/></svg>Facebook</span><span aria-hidden="true">M-Group Invest</span></span></a>
+      <a href="https://www.instagram.com/mgroupinvest/" target="_blank" rel="noopener"><span class="social-turn"><span><svg aria-hidden="true" fill="currentColor" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.8"><rect x="2" y="2" width="28" height="28" rx="8"/><circle cx="16" cy="16" r="6.8"/></g><circle cx="24.5" cy="7.6" r="1.85"/></svg>Instagram</span><span aria-hidden="true">@mgroupinvest</span></span></a>
+      <a href="https://www.tiktok.com/@mgroupinvest" target="_blank" rel="noopener"><span class="social-turn"><span><svg aria-hidden="true" fill="currentColor" viewBox="0 0 32 32"><path d="M18 1h5c.3 4.2 2.6 7.1 7 7.6v5.2a13 13 0 0 1-7-2.3v10.1a10 10 0 1 1-11-10v5.3a4.8 4.8 0 1 0 6 4.7Z"/></svg>TikTok</span><span aria-hidden="true">@mgroupinvest</span></span></a>
     </div>
   </section>
 </main>
@@ -507,7 +494,6 @@ body.hide-nav .promo{transform:translateY(-100%)}
   gsap.from('.ct-head h2', { y: 60, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.ct-head', start: 'top 85%' } });
   gsap.from('.form .fld, .form__send', { y: 30, opacity: 0, duration: .9, stagger: .06, ease: 'expo.out', scrollTrigger: { trigger: '.form', start: 'top 85%' } });
   gsap.from('.ct-call > *', { y: 40, opacity: 0, duration: 1, stagger: .08, ease: 'expo.out', scrollTrigger: { trigger: '.ct-call', start: 'top 90%' } });
-  gsap.from('.srow a', { y: 40, opacity: 0, duration: 1, stagger: .1, ease: 'expo.out', scrollTrigger: { trigger: '.srow', start: 'top 92%' } });
 })();
 </script>
 <script src="wycena.js"></script>
