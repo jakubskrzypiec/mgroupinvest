@@ -6,13 +6,11 @@
 <title>M-Group Invest — od projektu do realizacji</title>
 <meta name="description" content="M-Group Invest — firma budowlana i biuro projektowe. Projekty wnętrz, wykończenia, adaptacje poddaszy, ocieplenia i elewacje. Zakopane, Nowy Targ, Rabka-Zdrój, Myślenice.">
 <link rel="icon" href="img/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/900.ttf" as="font" type="font/ttf" crossorigin>
 <style>
 :root{
-  --white:#fff; --paper:#F5F3EF; --navy:#132654; --navy2:#0C1A3D; --blue:#2F5FD0; --blue-l:#E8EEFB;
-  --sand:#D8C6A6; --sand-l:#EFE6D6; --ink:#101828; --ink2:#3B4558; --line:#E2E0DA;
+  --white:#fff; --paper:#F5F3EF; --navy:#402b20; --navy2:#2b1f19; --blue:#765641; --blue-l:#e6e1d9;
+  --sand:#dfceba; --sand-l:#EFE6D6; --ink:#2c221c; --ink2:#625850; --line:#E2E0DA;
   --pad:clamp(16px,3.6vw,56px); --max:1400px; --ease:cubic-bezier(.2,.8,.2,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -60,28 +58,8 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .hero{position:relative;height:100vh;height:100svh;min-height:640px;overflow:hidden;background:var(--navy2);color:#fff}
 .hero__media{position:absolute;inset:0;clip-path:inset(0 0 0 0)}
 .hero__media img,.hero__media video{width:100%;height:100%;object-fit:cover}
-.hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,16,38,.78) 0%,rgba(8,16,38,.35) 45%,rgba(8,16,38,0) 70%),linear-gradient(0deg,rgba(8,16,38,.6),rgba(8,16,38,0) 45%)}
+.hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,17,10,.78) 0%,rgba(26,17,10,.35) 45%,rgba(26,17,10,0) 70%),linear-gradient(0deg,rgba(26,17,10,.6),rgba(26,17,10,0) 45%)}
 .hero__copy{position:absolute;left:var(--pad);bottom:clamp(36px,7vh,80px);max-width:760px;z-index:2}
-.hero.is-intro .hero__copy,.hero.is-intro .hero__aside{opacity:0;visibility:hidden}
-/* process captions that run with the film */
-.hsteps{position:absolute;inset:0;z-index:3;pointer-events:none;color:#fff}
-.hcap{position:absolute;left:var(--pad);bottom:clamp(96px,15vh,150px);display:flex;align-items:flex-start;gap:clamp(14px,1.6vw,24px);max-width:640px}
-.hcap__n{font-size:clamp(54px,6.4vw,104px);font-weight:600;letter-spacing:-.03em;line-height:.8;color:var(--sand)}
-.hcap__t{padding-top:4px}
-.hcap__t small{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75)}
-.hcap__t b{display:block;font-size:clamp(28px,3vw,46px);font-weight:600;letter-spacing:-.025em;line-height:1.05;margin-top:6px}
-.hcap__t p{margin-top:8px;font-size:clamp(15px,1.2vw,18px);color:rgba(255,255,255,.9);max-width:38ch}
-.hbar{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(36px,6vh,64px);display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
-.hbar div{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.55);transition:color .4s}
-.hbar div.on{color:#fff}
-.hbar i{display:block;height:3px;margin-bottom:10px;background:rgba(255,255,255,.25);position:relative;overflow:hidden}
-.hbar i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(var(--f,0));transform-origin:left}
-.hskip{position:absolute;z-index:4;right:var(--pad);top:calc(120px + 3vh);pointer-events:auto;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:13px;font-weight:600;cursor:pointer;backdrop-filter:none;transition:background .3s}
-.hskip:hover{background:rgba(255,255,255,.26)}
-.hscroll{position:absolute;left:50%;top:calc(120px + 3vh);transform:translateX(-50%);display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.06em;color:#fff;white-space:nowrap;transition:opacity .4s}
-.hscroll i{width:2px;height:22px;background:rgba(255,255,255,.35);position:relative;overflow:hidden}
-.hscroll i::after{content:"";position:absolute;left:0;right:0;top:0;height:50%;background:#fff;animation:hs 1.4s ease-in-out infinite}
-@keyframes hs{from{transform:translateY(-100%)}to{transform:translateY(200%)}}
 .hero__copy .eyebrow{color:var(--sand)}
 .hero h1{font-size:clamp(46px,7.2vw,118px);font-weight:600;letter-spacing:-.03em;line-height:.94;margin-top:18px}
 .hero h1 .l{display:block;overflow:hidden;padding-bottom:.16em;margin-bottom:-.1em}
@@ -94,22 +72,8 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .hero__area{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .hero__area span{padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);font-weight:600;font-size:13px}
 
-/* ---------- ABOUT: fly into the "o", then a clean white panel ---------- */
-.about{position:relative;background:var(--white)}
-.about__pin{position:relative;height:100vh;height:100svh;overflow:hidden;background:#fff}
-.about__stage{position:absolute;inset:0;display:grid;place-items:center;z-index:1}
-.about__big{font-size:clamp(60px,12.5vw,220px);font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--navy);white-space:nowrap}
-.about__big .y{color:var(--blue)}
-.about__lead{position:absolute;left:0;right:0;bottom:clamp(40px,9vh,100px);text-align:center;font-weight:600;color:var(--navy);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-.about__deco{position:absolute;inset:0;z-index:0;pointer-events:none}
-.about__grid{position:absolute;inset:0;background-image:linear-gradient(rgba(19,38,84,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(19,38,84,.07) 1px,transparent 1px);background-size:72px 72px;background-position:center;-webkit-mask-image:radial-gradient(ellipse 70% 65% at 50% 50%,#000 30%,transparent 85%);mask-image:radial-gradient(ellipse 70% 65% at 50% 50%,#000 30%,transparent 85%)}
-.anno{position:absolute;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);display:flex;align-items:center;gap:10px}
-.anno::before{content:"";width:28px;height:1.5px;background:var(--blue)}
-.anno--tl{left:var(--pad);top:150px}.anno--tr{right:var(--pad);top:150px;flex-direction:row-reverse}.anno--bl{left:var(--pad);bottom:clamp(40px,9vh,100px)}.anno--br{right:var(--pad);bottom:clamp(40px,9vh,100px);flex-direction:row-reverse}
-.dim{position:absolute;left:50%;top:calc(50% + clamp(50px,8vw,130px));width:min(82vw,1250px);transform:translateX(-50%);height:14px;border-left:1.5px solid var(--navy);border-right:1.5px solid var(--navy)}
-.dim::before{content:"";position:absolute;left:0;right:0;top:50%;height:1.5px;background:var(--navy);transform:scaleX(var(--d,1));transform-origin:center}
-.dim span{position:absolute;left:50%;top:22px;transform:translateX(-50%);white-space:nowrap;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
-.about__content{position:absolute;inset:0;z-index:3;background:#fff;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,5vw,90px);padding:120px max(var(--pad),calc((100% - var(--max)) / 2 + var(--pad))) 50px;opacity:0;visibility:hidden}
+/* ---------- ABOUT ---------- */
+.about__content{background:#fff;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,5vw,90px);padding:120px max(var(--pad),calc((100% - var(--max)) / 2 + var(--pad))) 50px;}
 .about__content h2{font-size:clamp(34px,4vw,62px);font-weight:600;letter-spacing:-.03em;line-height:1;margin-top:16px}
 .about__content p{margin-top:18px;font-size:16px;color:var(--ink2);max-width:52ch}
 .about__content .ph{height:min(68vh,640px)}
@@ -155,8 +119,8 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .roller__arm{position:absolute;right:-6px;bottom:50%;width:120px;height:160px}
 .opanel__photo{position:relative;align-self:stretch;display:flex;overflow:hidden;border-radius:6px;clip-path:inset(0 0 0 100% round 6px)}
 .opanel__photo .ph{flex:1}
-.opanel__num{position:absolute;right:18px;bottom:6px;font-size:clamp(70px,9vw,150px);font-weight:600;letter-spacing:-.03em;line-height:1;color:rgba(19,38,84,.14)}
-.oprog{position:absolute;left:var(--pad);right:var(--pad);bottom:28px;height:2px;background:rgba(19,38,84,.12);z-index:4}
+.opanel__num{position:absolute;right:18px;bottom:6px;font-size:clamp(70px,9vw,150px);font-weight:600;letter-spacing:-.03em;line-height:1;color:rgba(64,43,32,.14)}
+.oprog{position:absolute;left:var(--pad);right:var(--pad);bottom:28px;height:2px;background:rgba(64,43,32,.12);z-index:4}
 .oprog i{display:block;height:100%;background:var(--navy);transform:scaleX(0);transform-origin:left}
 
 /* ---------- REALIZATIONS: stacked cards ---------- */
@@ -169,7 +133,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .rcard__img{position:relative;overflow:hidden;display:flex;padding:14px}
 .rcard__img .ph{flex:1;background:rgba(255,255,255,.08);color:#fff}
 .rcard__img .ph small{color:rgba(255,255,255,.7)}
-.rcard:nth-child(3) .rcard__img .ph,.rcard:nth-child(5) .rcard__img .ph{background:rgba(19,38,84,.06);color:var(--navy)}
+.rcard:nth-child(3) .rcard__img .ph,.rcard:nth-child(5) .rcard__img .ph{background:rgba(64,43,32,.06);color:var(--navy)}
 .rcard:nth-child(3) .rcard__img .ph small,.rcard:nth-child(5) .rcard__img .ph small{color:var(--ink2)}
 .rcard__txt{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3vw,44px)}
 .rcard__txt small{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--sand)}
@@ -180,12 +144,12 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .rcard:nth-child(3){background:var(--sand-l);color:var(--ink)}
 .rcard:nth-child(3) .rcard__txt p{color:var(--ink2)}
 .rcard:nth-child(3) .rcard__txt small{color:var(--blue)}
-.rcard:nth-child(3) .rcard__n{color:rgba(19,38,84,.15)}
+.rcard:nth-child(3) .rcard__n{color:rgba(64,43,32,.15)}
 .rcard:nth-child(4){background:var(--navy2)}
 .rcard:nth-child(5){background:#fff;color:var(--ink);box-shadow:0 0 0 1px var(--line)}
 .rcard:nth-child(5) .rcard__txt p{color:var(--ink2)}
 .rcard:nth-child(5) .rcard__txt small{color:var(--blue)}
-.rcard:nth-child(5) .rcard__n{color:rgba(19,38,84,.12)}
+.rcard:nth-child(5) .rcard__n{color:rgba(64,43,32,.12)}
 
 /* ---------- REVIEWS ---------- */
 .reviews{padding:clamp(90px,10vw,150px) 0;background:var(--navy);color:#fff;overflow:hidden}
@@ -212,7 +176,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .frow{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(24px,4vw,56px)}
 .fld{position:relative;margin-top:30px}
 .fld label{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
-.fld input,.fld textarea{width:100%;height:52px;border:0;border-bottom:1.5px solid #CBD2DF;border-radius:0;background:transparent;padding:0;font:inherit;font-size:clamp(18px,1.5vw,22px);font-weight:500;color:var(--navy);outline:none}
+.fld input,.fld textarea{width:100%;height:52px;border:0;border-bottom:1.5px solid #ded8d0;border-radius:0;background:transparent;padding:0;font:inherit;font-size:clamp(18px,1.5vw,22px);font-weight:500;color:var(--navy);outline:none}
 .fld textarea{height:auto;min-height:110px;padding-top:12px;resize:vertical}
 .fld::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
 .fld:focus-within::after{transform:scaleX(1)}
@@ -284,52 +248,43 @@ body.hide-nav .promo{transform:translateY(-100%)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="wycena.css">
+<link rel="stylesheet" href="krem.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol></svg>
 
-<div class="promo">8% rabatu przy rezerwacji terminu na rok <b>2027</b>!</div>
+<div class="promo">8% rabatu przy rezerwacji terminu na rok <b>2027!</b></div>
 <header class="nav" id="nav">
   <a href="#top" class="nav__logo" aria-label="M-Group Invest"><img src="img/logo.png" alt="M-Group Invest"></a>
-  <nav class="nav__links"><a href="#o-nas">O nas</a><a href="#oferta">Oferta</a><a href="#realizacje">Realizacje</a><a href="#opinie">Opinie</a><a href="#kontakt">Kontakt</a></nav>
+  <nav class="nav__links"><a href="#o-nas">O nas</a><a href="#oferta">Oferta</a><a href="#realizacje">Realizacje</a><a href="#pakiety">Pakiety</a><a href="#wycena">Kalkulator</a><a href="#opinie">Opinie</a><a href="#kontakt">Kontakt</a></nav>
   <button class="burger" aria-label="Menu">☰</button>
 </header>
-<div class="mnav" id="mnav"><button class="mnav__x" aria-label="Zamknij">✕</button><a href="#o-nas">O nas</a><a href="#oferta">Oferta</a><a href="#realizacje">Realizacje</a><a href="#opinie">Opinie</a><a href="#kontakt">Kontakt</a></div>
+<div class="mnav" id="mnav"><button class="mnav__x" aria-label="Zamknij">✕</button><a href="#o-nas">O nas</a><a href="#oferta">Oferta</a><a href="#realizacje">Realizacje</a><a href="#pakiety">Pakiety</a><a href="#wycena">Kalkulator</a><a href="#opinie">Opinie</a><a href="#kontakt">Kontakt</a></div>
 
 <main id="top">
-  <!-- HERO (zdjęcie zamienimy później na film) -->
   <section class="hero" id="hero">
-    <div class="hero__media" id="hmedia"><video id="hvideo" muted playsinline preload="auto" poster="img/hero-poster.jpg" aria-label="Film: od projektu do gotowego domu"><source src="img/hero-scrub-sm.mp4" type="video/mp4" media="(max-width: 900px)"><source src="img/hero-scrub.mp4" type="video/mp4"></video></div>
-    <div class="hsteps" id="hsteps" aria-live="polite">
-      <div class="hcap" id="hcap"><span class="hcap__n" id="hn">01</span><div class="hcap__t"><small>Od projektu do realizacji</small><b id="ht">Projekt</b><p id="hp">Projektujemy wnętrze w 2D i 3D, z wizualizacją.</p></div></div>
-      <div class="hbar" id="hbar"><div><i></i>Projekt</div><div><i></i>Stan surowy</div><div><i></i>Wykończenie</div><div><i></i>Aranżacja</div><div><i></i>Elewacja</div></div>
-      <button class="hskip" id="hskip" type="button">Pomiń →</button>
-      <span class="hscroll" id="hscroll">Przewijaj, żeby wejść do środka<i></i></span>
-    </div>
+    <div class="hero__media"><img src="img/salon.webp" fetchpriority="high" alt="Jasny salon z kremową sofą i aneksem kuchennym w drewnie orzechowym"></div>
     <div class="hero__copy">
       <span class="eyebrow">Firma budowlana &amp; Biuro projektowe</span>
       <h1><span class="l"><span>Od projektu</span></span><span class="l"><span>do realizacji</span></span></h1>
       <p class="hero__sub">Projektujemy i wykańczamy wnętrza, adaptujemy poddasza, ocieplamy i wykonujemy elewacje. Umów się na bezpłatną wycenę.</p>
-      <div class="hero__acts"><a href="#kontakt" class="btn">Bezpłatna wycena <svg><use href="#arr"/></svg></a><a href="#realizacje" class="btn btn--ghost">Zobacz realizacje</a></div>
+      <div class="hero__acts"><a href="#kontakt" class="btn">Bezpłatna wycena</a><a href="#realizacje" class="btn btn--ghost">Zobacz realizacje</a></div>
     </div>
     <div class="hero__aside"><span class="hero__score">5/5</span><span class="hero__stars">★★★★★</span><span>Ocena naszych klientów</span></div>
   </section>
 
-  <!-- ABOUT: wlot w literę „o”, potem biały ekran -->
+  <!-- ABOUT -->
   <section class="about" id="o-nas">
-    <div class="about__pin" id="aboutPin">
-      <div class="about__deco" id="adeco"><i class="about__grid"></i><span class="anno anno--tl">M-Group Invest</span><span class="anno anno--tr">Firma budowlana &amp; Biuro projektowe</span><span class="anno anno--bl">Projekty · Wnętrza · Elewacje</span><span class="anno anno--br">15+ lat doświadczenia</span></div>
-      <div class="about__stage"><div class="about__big" id="abig">Działamy <span id="zo">o</span>d <span class="y">2012</span></div></div>
-      <div class="about__content" id="acontent">
+      <div class="about__content">
         <div>
           <span class="eyebrow">Poznaj naszą firmę</span>
           <h2>Zespół zajmujący się projektem i realizacją</h2>
           <p>Jesteśmy firmą specjalizującą się w projektowaniu wnętrz oraz kompleksowej realizacji wymarzonych przestrzeni życiowych i biurowych. Łączymy kreatywność, zaawansowane rozwiązania projektowe i profesjonalną realizację.</p>
           <p>W 2022 roku narodziła się firma M-Group Invest, ale jej korzenie sięgają roku 2012/2013. Nasz zespół zawsze słucha Twoich pomysłów i pomaga Ci je zrealizować.</p>
         </div>
-        <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg><b>Miejsce na zdjęcie</b><small>Zespół lub realizacja</small></div>
+        <img class="interior" loading="lazy" src="img/22.webp" alt="">
       </div>
-    </div>
   </section>
 
   <!-- OFFER: poziomo, wałek maluje każdą usługę -->
@@ -344,31 +299,31 @@ body.hide-nav .promo{transform:translateY(-100%)}
             <p>Od wizualizacji 3D, przez kompleksowe wykończenie, po ocieplenie i nową elewację — jedna firma na każdym etapie.</p>
             <div class="ohint">Przewijaj <span></span></div>
           </div>
-          
+
         </div>
-        <div class="opanel" style="--pc:#2F5FD0;--tc:#fff;--sc:#D8C6A6">
-          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#132654"/></svg></div>
+        <div class="opanel" style="--pc:#765641;--tc:#fff;--sc:#dfceba">
+          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#402b20"/></svg></div>
             <div class="swatch__in"><small>01 — PROJEKT</small><h3>Wykonanie projektu wnętrza</h3><p>Tworzymy niepowtarzalne wnętrza, które inspirują, relaksują i spełniają funkcjonalne wymagania.</p><a href="#kontakt" class="btn btn--white">Zapytaj o projekt <svg><use href="#arr"/></svg></a></div>
           </div>
-          <div class="opanel__photo"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg><b>Miejsce na zdjęcie</b><small>Projekt wnętrza</small></div><span class="opanel__num">01</span></div>
+          <div class="opanel__photo"><img class="interior" loading="lazy" src="img/26.webp" alt=""><span class="opanel__num">01</span></div>
         </div>
-        <div class="opanel" style="--pc:#D8C6A6">
-          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#132654"/></svg></div>
+        <div class="opanel" style="--pc:#dfceba">
+          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#402b20"/></svg></div>
             <div class="swatch__in"><small>02 — WNĘTRZA</small><h3>Realizacja i wykończenie</h3><p>Dzięki kompleksowemu wykańczaniu wnętrz nie musisz się martwić żadnym etapem remontu. Zapewniamy eleganckie i funkcjonalne wnętrza.</p><a href="#kontakt" class="btn">Zapytaj o wykończenie <svg><use href="#arr"/></svg></a></div>
           </div>
-          <div class="opanel__photo"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg><b>Miejsce na zdjęcie</b><small>Realizacja i wykończenie</small></div><span class="opanel__num">02</span></div>
+          <div class="opanel__photo"><img class="interior" loading="lazy" src="img/9.webp" alt=""><span class="opanel__num">02</span></div>
         </div>
-        <div class="opanel" style="--pc:#E8EEFB">
-          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#132654"/></svg></div>
+        <div class="opanel" style="--pc:#e6e1d9">
+          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#402b20"/></svg></div>
             <div class="swatch__in"><small>03 — PODDASZA</small><h3>Adaptacje poddaszy</h3><p>Lepsza izolacja termiczna i akustyczna poddasza — kompleksowe rozwiązania z wykorzystaniem wełny mineralnej.</p><a href="#kontakt" class="btn">Zapytaj o poddasze <svg><use href="#arr"/></svg></a></div>
           </div>
-          <div class="opanel__photo"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg><b>Miejsce na zdjęcie</b><small>Adaptacja poddasza</small></div><span class="opanel__num">03</span></div>
+          <div class="opanel__photo"><img class="interior" loading="lazy" src="img/13.webp" alt=""><span class="opanel__num">03</span></div>
         </div>
-        <div class="opanel" style="--pc:#132654;--tc:#fff;--sc:#D8C6A6">
-          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#2F5FD0"/></svg></div>
+        <div class="opanel" style="--pc:#402b20;--tc:#fff;--sc:#dfceba">
+          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#765641"/></svg></div>
             <div class="swatch__in"><small>04 — ELEWACJE</small><h3>Ocieplenia i elewacje</h3><p>Kompleksowe ocieplanie i wykańczanie elewacji. Twój dom zyska wyższą wartość, nowoczesny wygląd i lepszą izolację.</p><a href="#kontakt" class="btn btn--white">Zapytaj o elewację <svg><use href="#arr"/></svg></a></div>
           </div>
-          <div class="opanel__photo"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg><b>Miejsce na zdjęcie</b><small>Ocieplenie i elewacja</small></div><span class="opanel__num">04</span></div>
+          <div class="opanel__photo"><img class="interior" loading="lazy" src="img/7.webp" alt=""><span class="opanel__num">04</span></div>
         </div>
       </div>
       <div class="oprog"><i id="oprog"></i></div>
@@ -378,16 +333,47 @@ body.hide-nav .promo{transform:translateY(-100%)}
   <!-- REALIZATIONS -->
   <section class="real" id="realizacje">
     <div class="wrap">
-      <div class="real__head"><div><span class="eyebrow">Wybrane realizacje</span><h2 class="h2" style="margin-top:18px">Inspiracje dla Twojego projektu</h2></div><p>Mieszkania, apartamenty i domy jednorodzinne — od łazienek, przez salony, po elewacje.</p></div>
+      <div class="real__head"><div><span class="eyebrow">Realizacje · zdjęcia poglądowe</span><h2 class="h2" style="margin-top:18px">Inspiracje dla Twojego projektu</h2></div><p>Mieszkania, apartamenty i domy jednorodzinne — od łazienek, przez salony, po elewacje.</p></div>
       <div class="rcards">
-        <article class="rcard"><div class="rcard__img"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg><b>Miejsce na zdjęcie</b><small>Realizacja nr 1</small></div></div><div class="rcard__txt"><div><small>Realizacja</small><h3>Realizacja nr 1</h3><p>Krótki opis realizacji — rodzaj obiektu, zakres prac i lokalizacja.</p></div><span class="rcard__n">01</span></div></article>
-        <article class="rcard"><div class="rcard__img"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg><b>Miejsce na zdjęcie</b><small>Realizacja nr 2</small></div></div><div class="rcard__txt"><div><small>Realizacja</small><h3>Realizacja nr 2</h3><p>Krótki opis realizacji — rodzaj obiektu, zakres prac i lokalizacja.</p></div><span class="rcard__n">02</span></div></article>
-        <article class="rcard"><div class="rcard__img"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg><b>Miejsce na zdjęcie</b><small>Realizacja nr 3</small></div></div><div class="rcard__txt"><div><small>Realizacja</small><h3>Realizacja nr 3</h3><p>Krótki opis realizacji — rodzaj obiektu, zakres prac i lokalizacja.</p></div><span class="rcard__n">03</span></div></article>
-        <article class="rcard"><div class="rcard__img"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg><b>Miejsce na zdjęcie</b><small>Realizacja nr 4</small></div></div><div class="rcard__txt"><div><small>Realizacja</small><h3>Realizacja nr 4</h3><p>Krótki opis realizacji — rodzaj obiektu, zakres prac i lokalizacja.</p></div><span class="rcard__n">04</span></div></article>
-        <article class="rcard"><div class="rcard__img"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg><b>Miejsce na zdjęcie</b><small>Realizacja nr 5</small></div></div><div class="rcard__txt"><div><small>Realizacja</small><h3>Realizacja nr 5</h3><p>Krótki opis realizacji — rodzaj obiektu, zakres prac i lokalizacja.</p></div><span class="rcard__n">05</span></div></article>
+        <article class="rcard"><div class="rcard__img"><img class="interior" loading="lazy" src="img/17.webp" alt=""></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Salon z kominkiem</h3><p>Jasny tynk, naturalne drewno i symetryczne przeszklenia po obu stronach kominka.</p></div><span class="rcard__n">01</span></div></article>
+        <article class="rcard"><div class="rcard__img"><img class="interior" loading="lazy" src="img/18.webp" alt=""></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Łazienka z oknem</h3><p>Szare płytki, zabudowa umywalki i wanna w świetle dziennym.</p></div><span class="rcard__n">02</span></div></article>
+        <article class="rcard"><div class="rcard__img"><img class="interior" loading="lazy" src="img/27.webp" alt=""></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Sypialnia w szarościach</h3><p>Miękkie tkaniny i jasne ściany na tle ciemnej stolarki okiennej.</p></div><span class="rcard__n">03</span></div></article>
+        <article class="rcard"><div class="rcard__img"><img class="interior" loading="lazy" src="img/2.webp" alt=""></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Otwarta jadalnia</h3><p>Drewniane panele wyznaczają granicę między jadalnią a salonem.</p></div><span class="rcard__n">04</span></div></article>
+        <article class="rcard"><div class="rcard__img"><img class="interior" loading="lazy" src="img/28.webp" alt=""></div><div class="rcard__txt"><div><small>Inspiracja</small><h3>Dom po zmroku</h3><p>Pionowe lamele i ciepłe światło podkreślają bryłę budynku.</p></div><span class="rcard__n">05</span></div></article>
       </div>
     </div>
   </section>
+
+<section id="pakiety" class="wrap">
+<span class="eyebrow">Pakiety wykończeniowe</span>
+<h2 class="h2">Wybierz standard wykończenia</h2>
+<div class="plans"></div>
+</section>
+<section id="wycena">
+<div class="wrap quote">
+<div class="model"><span class="eyebrow">Kalkulator remontu</span>
+<h2 class="h2">Policz koszt swojego remontu</h2>
+<div class="flat" role="group" aria-label="Poglądowa makieta mieszkania"></div>
+<div class="legend" aria-live="polite"></div></div>
+<form id="wizard">
+<div class="qstep"></div><progress max="5" value="1"></progress>
+<div id="steps">
+<div><h3>Jaki metraż ma mieszkanie?</h3>
+<label class="meters" for="slider">Metraż <output for="slider"></output></label>
+<input id="slider" type="range" min="40" max="150" value="50" aria-label="Metraż w metrach kwadratowych">
+<div class="ends">40 m²<span>150 m²</span></div>
+<p class="timing"></p></div>
+<div hidden><h3>Jaki standard wykończenia?</h3></div>
+<div hidden><h3>Kiedy odbierasz klucze?</h3></div>
+<div hidden><h3>Co jeszcze wycenić?</h3><p>Możesz zaznaczyć kilka dodatków lub pominąć ten krok.</p></div>
+<div hidden><h3>Gdzie wysłać wycenę?</h3><p>Jeśli chcesz poprosić o ofertę, uzupełnij dane. Sam wynik możesz zobaczyć bez ich podawania.</p>
+<label>Imię<input id="qname" autocomplete="given-name"></label><label>Telefon<input id="qtel" type="tel" autocomplete="tel"></label></div>
+<div hidden><h3>Wstępny koszt remontu</h3><strong id="sum"></strong><p id="details"></p><button id="restart" type="button">Policz ponownie</button></div>
+</div>
+<div class="qbuttons"><button type="button" id="prev">Wstecz</button><button class="btn" id="next">Dalej</button></div>
+<small>Przykładowe ceny, zakresy i terminy. Kalkulacja nie uwzględnia rabatów i nie stanowi oferty.</small>
+</form>
+</div></section>
 
   <!-- REVIEWS -->
   <section class="reviews" id="opinie">
@@ -411,18 +397,23 @@ body.hide-nav .promo{transform:translateY(-100%)}
   <section class="contact" id="kontakt">
     <div class="wrap">
       <div class="ct-head"><span class="eyebrow">Darmowa konsultacja</span><h2>Porozmawiajmy o Twoim projekcie</h2></div>
-      <form class="form" id="form" novalidate>
-        <div class="frow"><div class="fld"><label for="f1">Imię</label><input id="f1" autocomplete="given-name"></div><div class="fld"><label for="f2">Nazwisko</label><input id="f2" autocomplete="family-name"></div></div>
-        <div class="frow"><div class="fld"><label for="f3">E-mail</label><input id="f3" type="email" autocomplete="email"></div><div class="fld"><label for="f4">Telefon kontaktowy</label><input id="f4" type="tel" autocomplete="tel"></div></div>
-        <div class="fld fld--area"><label for="f5">Opowiedz nam o swoim projekcie</label><textarea id="f5"></textarea></div>
-        <div class="form__send"><p>Wyślij wiadomość — oddzwonimy i umówimy bezpłatną wycenę.</p><button class="btn" type="submit">Wyślij zapytanie <svg><use href="#arr"/></svg></button></div>
+      <form class="form" id="form"><h3>Zapytaj o wycenę</h3><div id="brief" hidden></div>
+        <div class="frow"><div class="fld"><label for="f1">Imię</label><input id="f1" required placeholder="Twoje imię" autocomplete="given-name"></div><div class="fld"><label for="f2">Nazwisko</label><input id="f2" placeholder="Nazwisko" autocomplete="family-name"></div></div>
+        <div class="frow"><div class="fld"><label for="f3">E-mail</label><input id="f3" placeholder="adres@email.pl" type="email" autocomplete="email"></div><div class="fld"><label for="f4">Telefon kontaktowy</label><input id="f4" required placeholder="+48 000 000 000" type="tel" autocomplete="tel"></div></div>
+        <div class="fld fld--area"><label for="f5">Opowiedz nam o swoim projekcie</label><textarea id="f5" placeholder="Lokalizacja, zakres prac, planowany termin…"></textarea></div>
+        <div class="form__send"><p>Wiadomość wyślesz w swojej aplikacji pocztowej.</p><button class="btn" type="submit">Przygotuj e-mail <svg><use href="#arr"/></svg></button></div>
         <div class="form__ok">Dziękujemy! Oddzwonimy najszybciej, jak to możliwe.</div>
       </form>
       <div class="ct-call">
         <small>Wolisz zadzwonić?</small>
         <a class="big" href="tel:+48886866105">886 866 105</a>
-        <div class="ct-line"><a href="tel:+48662078445">662 078 445</a><a href="mailto:biuro@m-groupinvest.com">biuro@m-groupinvest.com</a><span>Morawczyna 69, 34-404</span></div>
-        <div class="ct-line" style="margin-top:10px"><span>Pon–pt 09:00–19:00 · Zakopane – Nowy Targ – Rabka-Zdrój – Myślenice</span></div>
+        <div class="contact-list">
+          <a href="tel:+48662078445"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-4 1A19 19 0 0 1 3 7Q2 3 4 3Z"/></svg>662 078 445</a>
+          <a href="mailto:biuro@m-groupinvest.com"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5H22V19H2ZM2 6l10 8L22 6"/></svg>biuro@m-groupinvest.com</a>
+          <span><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a8 8 0 1 0 0 20 8 8 0 1 0 0-20M12 7v5l4 2"/></svg>Pon–pt 09:00–19:00</span>
+          <span><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM12 6a3 3 0 1 0 0 6 3 3 0 1 0 0-6"/></svg>Morawczyna 69, 34-404</span>
+        </div>
+        <p>Zakopane · Nowy Targ · Rabka-Zdrój · Myślenice</p>
       </div>
     </div>
   </section>
@@ -460,16 +451,16 @@ body.hide-nav .promo{transform:translateY(-100%)}
   $('.burger').addEventListener('click', function(){ mnav.classList.add('open'); });
   $('.mnav__x').addEventListener('click', function(){ mnav.classList.remove('open'); });
   $$('#mnav a').forEach(function(a){ a.addEventListener('click', function(){ mnav.classList.remove('open'); }); });
-  var form = $('#form'); form.addEventListener('submit', function(e){ e.preventDefault(); form.classList.add('sent'); });
+
 
   /* reviews: auto slider with progress bars */
   var rq = $$('.rq'), rb = $$('#rnav button'), ri = 0, rtw = null;
   function showR(k){ if (rtw) rtw.kill(); rq.forEach(function(q, j){ q.classList.toggle('on', j === k); }); rb.forEach(function(b, j){ var i = b.querySelector('i'); i.style.transform = j < k ? 'scaleX(1)' : 'scaleX(0)'; }); ri = k;
-    if (hasG) { gsap.fromTo(rq[k], { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: .8, ease: 'expo.out' }); rtw = gsap.fromTo(rb[k].querySelector('i'), { scaleX: 0 }, { scaleX: 1, duration: 6, ease: 'none', onComplete: function(){ showR((ri + 1) % rq.length); } }); } }
+    if (hasG && !reduce) { gsap.fromTo(rq[k], { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: .8, ease: 'expo.out' }); rtw = gsap.fromTo(rb[k].querySelector('i'), { scaleX: 0 }, { scaleX: 1, duration: 6, ease: 'none', onComplete: function(){ showR((ri + 1) % rq.length); } }); } }
   rb.forEach(function(b, j){ b.addEventListener('click', function(){ showR(j); }); });
   showR(0);
 
-  if (!hasG || reduce) { $('#acontent').style.opacity = 1; $('#acontent').style.visibility = 'visible'; var hv = $('#hvideo'); hv.removeAttribute('autoplay'); hv.poster = 'img/hero-end.jpg'; $('#hsteps').style.display = 'none'; return; }
+  if (!hasG || !window.ScrollTrigger || reduce || innerHeight<550) { document.body.classList.add('static'); return; }
   gsap.registerPlugin(ScrollTrigger);
   var lenis = null;
   if (window.Lenis) { lenis = new Lenis({ lerp: .09 }); window.__lenis = lenis; lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(function(t){ lenis.raf(t * 1000); }); gsap.ticker.lagSmoothing(0); }
@@ -478,84 +469,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
   var lastY = 0;
   window.addEventListener('scroll', function(){ var y = scrollY; document.body.classList.toggle('scrolled', y > 30); document.body.classList.toggle('hide-nav', y > lastY && y > 600); lastY = y; }, { passive: true });
 
-  /* HERO: walk-through driven by scroll; captions follow the film, the headline appears when the house is finished */
-  var hero = $('#hero'), vid = $('#hvideo'), hsteps = $('#hsteps'), bars = $$('#hbar > div'), revealed = false, curStep = -1;
-  var STEPS = [
-    { t: 0,   n: '01', b: 'Projekt',     p: 'Projektujemy wnętrze w 2D i 3D, z wizualizacją.' },
-    { t: 2.6, n: '02', b: 'Stan surowy', p: 'Wchodzimy na budowę i przygotowujemy ściany.' },
-    { t: 4.6, n: '03', b: 'Wykończenie', p: 'Malujemy ściany i układamy podłogi.' },
-    { t: 6.0, n: '04', b: 'Aranżacja',   p: 'Wnętrze gotowe do zamieszkania.' },
-    { t: 11,  n: '05', b: 'Elewacja',    p: 'Na koniec ocieplenie i elewacja domu.' }
-  ], END = 15.8, dur = 20.5, target = 0, cur = 0;
-  if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; window.scrollTo(0, 0);
-  window.addEventListener('load', function(){ if (!location.hash) { window.scrollTo(0, 0); if (lenis) lenis.scrollTo(0, { immediate: true, force: true }); } });
-  hero.classList.add('is-intro'); vid.pause();
-  vid.addEventListener('loadedmetadata', function(){ dur = vid.duration || dur; });
-  function showStep(k){
-    if (k === curStep) return; curStep = k;
-    bars.forEach(function(b, j){ b.classList.toggle('on', j === k); });
-    gsap.to('#hcap', { opacity: 0, y: -14, duration: .2, overwrite: true, onComplete: function(){
-      $('#hn').textContent = STEPS[k].n; $('#ht').textContent = STEPS[k].b; $('#hp').textContent = STEPS[k].p;
-      gsap.fromTo('#hcap', { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: .45, ease: 'power3.out' });
-    } });
-  }
-  var revealTl = gsap.timeline({ paused: true, defaults: { ease: 'expo.out' }, onReverseComplete: function(){ hero.classList.add('is-intro'); } })
-    .fromTo('.hero__copy .eyebrow', { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: .8 }, 0)
-    .fromTo('.hero h1 .l > span', { yPercent: 110 }, { yPercent: 0, duration: 1.1, stagger: .1 }, .05)
-    .fromTo('.hero__sub, .hero__acts > *', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .9, stagger: .08 }, .25)
-    .fromTo('.hero__aside > *', { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: .8, stagger: .08 }, .4);
-  function setRevealed(on){
-    if (on === revealed) return; revealed = on;
-    if (on) { hero.classList.remove('is-intro'); gsap.to(hsteps, { autoAlpha: 0, duration: .5 }); revealTl.timeScale(1).play(); }
-    else { gsap.to(hsteps, { autoAlpha: 1, duration: .4 }); revealTl.timeScale(2).reverse(); }
-  }
-  /* the film follows the scroll position, eased so it glides instead of jumping */
-  function tick(){
-    cur += (target - cur) * .07;
-    if (Math.abs(target - cur) < .001) cur = target;
-    /* only ask for a new frame once the previous one is decoded, so seeks never pile up */
-    if (vid.readyState >= 1 && !vid.seeking && Math.abs(vid.currentTime - cur) > .02) vid.currentTime = cur;
-    var k = 0; for (var i = 0; i < STEPS.length; i++) if (cur >= STEPS[i].t) k = i;
-    showStep(k);
-    bars.forEach(function(b, j){ var a = STEPS[j].t, z = j < STEPS.length - 1 ? STEPS[j + 1].t : END; b.querySelector('i').style.setProperty('--f', Math.max(0, Math.min(1, (cur - a) / (z - a)))); });
-    setRevealed(cur >= END);
-    $('#hscroll').style.opacity = cur > .4 ? 0 : 1;
-    requestAnimationFrame(tick);
-  }
-  var heroST = ScrollTrigger.create({ trigger: '#hero', start: 'top top', end: '+=900%', pin: true, onUpdate: function(st){ target = st.progress * (dur - .05); } });
-  $('#hskip').addEventListener('click', function(){ lenis ? lenis.scrollTo(heroST.end - innerHeight * .1, { duration: 2 }) : window.scrollTo(0, heroST.end); });
-  requestAnimationFrame(tick);
-  gsap.from('#hmedia', { clipPath: 'inset(8% 8% 8% 8%)', duration: 1.6, ease: 'expo.out' });
-
-  /* ABOUT: camera flies into the "o" of "od", the white inside of the letter becomes the next screen */
-  var big = $('#abig'), zo = $('#zo'), zoDelta = { x: 0, y: 0 };
-  function zoOrigin(){
-    /* exact centre of the letter: baseline from a zero-size probe, glyph height from canvas metrics */
-    var b = big.getBoundingClientRect(), z = zo.getBoundingClientRect(), fs = parseFloat(getComputedStyle(big).fontSize);
-    var probe = zo.querySelector('i'); if (!probe) { probe = document.createElement('i'); probe.style.cssText = 'display:inline-block;width:0;height:0;vertical-align:baseline'; zo.appendChild(probe); }
-    var baseY = probe.getBoundingClientRect().top;
-    var c = document.createElement('canvas').getContext('2d'); c.font = '600 ' + fs + 'px "Inter Tight"';
-    var m = c.measureText('o');
-    var gy = baseY - (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2;
-    var gx = z.left + (m.actualBoundingBoxRight !== undefined ? (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2 + 0 : z.width / 2);
-    var st = document.querySelector('.about__stage').getBoundingClientRect();
-    zoDelta = { x: st.width / 2 - (gx - st.left), y: st.height / 2 - (gy - st.top) };
-    return (gx - b.left) + 'px ' + (gy - b.top) + 'px';
-  }
-  function setOrigin(){ var t = big.style.transform; big.style.transform = 'none'; var o = zoOrigin(); big.style.transform = t; gsap.set(big, { transformOrigin: o }); }
-  setOrigin(); if (document.fonts) document.fonts.ready.then(function(){ setOrigin(); ScrollTrigger.refresh(); });
-  gsap.from('#abig', { yPercent: 40, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '#aboutPin', start: 'top 70%' } });
-  gsap.timeline({ scrollTrigger: { trigger: '#aboutPin', start: 'top top', end: '+=200%', pin: true, scrub: .6, invalidateOnRefresh: true, onRefreshInit: setOrigin } })
-    .to('#adeco', { opacity: 0, duration: .25 }, 0)
-    .to(big, { scale: 60, ease: 'power3.in', duration: .8 }, 0)
-    .to(big, { x: function(){ return zoDelta.x; }, y: function(){ return zoDelta.y; }, ease: 'power2.inOut', duration: .5 }, 0)
-    .fromTo('#acontent', { autoAlpha: 0 }, { autoAlpha: 1, duration: .08 }, .72)
-    .to('.about__stage', { opacity: 0, duration: .02 }, .8)
-    .fromTo('#acontent > div:first-child > *', { y: 50, opacity: 0 }, { y: 0, opacity: 1, stagger: .035, duration: .22, ease: 'power3.out' }, .74)
-    .fromTo('#acontent .ph', { clipPath: 'inset(0% 0% 100% 0% round 8px)' }, { clipPath: 'inset(0% 0% 0% 0% round 8px)', duration: .3, ease: 'power3.inOut' }, .74)
-    .to({}, { duration: .25 });
-  gsap.from('.anno', { opacity: 0, y: 14, duration: .9, stagger: .08, ease: 'expo.out', scrollTrigger: { trigger: '#aboutPin', start: 'top 60%' } });
-
+  if(document.fonts) document.fonts.ready.then(function(){ ScrollTrigger.refresh(); });
   /* OFFER: horizontal track; in every panel a roller paints the swatch top to bottom */
   var track = $('#otrack');
   function dist(){ return Math.max(0, track.scrollWidth - innerWidth); }
@@ -596,5 +510,6 @@ body.hide-nav .promo{transform:translateY(-100%)}
   gsap.from('.srow a', { y: 40, opacity: 0, duration: 1, stagger: .1, ease: 'expo.out', scrollTrigger: { trigger: '.srow', start: 'top 92%' } });
 })();
 </script>
+<script src="wycena.js"></script>
 </body>
 </html>
