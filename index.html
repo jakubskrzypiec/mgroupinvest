@@ -123,20 +123,10 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .oprog{position:absolute;left:var(--pad);right:var(--pad);bottom:28px;height:2px;background:rgba(64,43,32,.12);z-index:4}
 .oprog i{display:block;height:100%;background:var(--navy);transform:scaleX(0);transform-origin:left}
 
-/* ---------- REALIZATIONS: stacked cards ---------- */
+/* ---------- REALIZATIONS ---------- */
 .real{padding:clamp(100px,11vw,160px) 0 clamp(60px,8vw,100px)}
 .real__head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,70px)}
 .real__head p{max-width:40ch;color:var(--ink2)}
-.rcards{position:relative}
-.rcard{position:sticky;top:clamp(110px,14vh,140px);height:min(74vh,700px);margin-bottom:6vh;border-radius:8px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 0 0 1px var(--line),0 12px 40px #3924120a;display:grid;grid-template-columns:1.25fr .75fr;transform-origin:50% 0;will-change:transform}
-.rcard:last-child{margin-bottom:0}
-.rcard__img{position:relative;overflow:hidden;display:flex;padding:14px}
-
-.rcard__txt{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3vw,44px)}
-.rcard__txt small{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
-.rcard__txt h3{font-size:clamp(30px,3.2vw,52px);font-weight:600;letter-spacing:-.03em;line-height:1;margin-top:12px}
-.rcard__txt p{color:var(--ink2);margin-top:14px}
-.rcard__n{font-size:clamp(60px,7vw,110px);font-weight:600;letter-spacing:-.03em;line-height:.8;color:#d9d0c7}
 
 /* ---------- REVIEWS ---------- */
 .reviews{padding:clamp(90px,10vw,150px) 0;background:var(--navy);color:#fff;overflow:hidden}
@@ -204,7 +194,6 @@ body.hide-nav .promo{transform:translateY(-100%)}
   .opanel--intro{width:100vw;grid-template-rows:auto}
   .opanel--intro > div:last-child{display:none}
   .swatch{padding:26px}
-  .rcard{grid-template-columns:1fr;grid-template-rows:1.1fr .9fr}
   .rv{grid-template-columns:1fr}
   .about__content{grid-template-columns:1fr;align-content:center;padding-top:100px;gap:20px}
   .about__content .ph{height:28vh}
@@ -223,7 +212,8 @@ body.hide-nav .promo{transform:translateY(-100%)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <link rel="stylesheet" href="wycena.css">
-<link rel="stylesheet" href="krem.css">
+<link rel="stylesheet" href="krem.css?v=20261230">
+<link rel="stylesheet" href="szklo.css?v=20261230">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol></svg>
@@ -307,29 +297,14 @@ body.hide-nav .promo{transform:translateY(-100%)}
   <!-- REALIZATIONS -->
   <section class="real" id="realizacje">
     <div class="wrap">
-      <div class="real__head"><div><span class="eyebrow">Realizacje</span><h2 class="h2" style="margin-top:18px">Inspiracje dla Twojego projektu</h2></div><p>Wybrane wnętrza wykończone przez M-Group Invest.</p></div>
-      <div class="rcards">
-        <article class="rcard">
-          <div class="rcard__img"><img src="img/realizacje/salon-aneks.webp" alt="Kremowa sofa, dwa okrągłe stoliki i aneks z białymi oraz drewnianymi frontami" loading="lazy" decoding="async"></div>
-          <div class="rcard__txt"><div><small>M-Group Invest</small><h3>Salon z aneksem</h3><p>Jasna podłoga w jodełkę łączy salon z kuchnią. Na ścianie za sofą proste listwy tworzą ramy.</p></div><span class="rcard__n">01</span></div>
-        </article>
-        <article class="rcard">
-          <div class="rcard__img"><img src="img/realizacje/sypialnia.webp" alt="Łóżko z granatową narzutą, podświetlona tapeta i zabudowa do sufitu" loading="lazy" decoding="async"></div>
-          <div class="rcard__txt"><div><small>M-Group Invest</small><h3>Sypialnia z tapetą</h3><p>Ciepłe światło nad drewnianym zagłówkiem podkreśla wzór liści na tapecie.</p></div><span class="rcard__n">02</span></div>
-        </article>
-        <article class="rcard">
-          <div class="rcard__img"><img src="img/realizacje/lazienka-drewno.webp" alt="Wanna ze szklanym parawanem, umywalka nablatowa i drewniana szafka nad WC" loading="lazy" decoding="async"></div>
-          <div class="rcard__txt"><div><small>M-Group Invest</small><h3>Łazienka z drewnem</h3><p>Duże lustro odbija światło z okna. Czarne baterie kontrastują z jasnymi płytkami i drewnianą zabudową.</p></div><span class="rcard__n">03</span></div>
-        </article>
-        <article class="rcard">
-          <div class="rcard__img"><img src="img/realizacje/salon-bar.webp" alt="Grafitowy narożnik przy oknie i drewniany bar z wysokimi krzesłami" loading="lazy" decoding="async"></div>
-          <div class="rcard__txt"><div><small>M-Group Invest</small><h3>Salon z barem</h3><p>Drewniany blat oddziela kuchnię od strefy wypoczynku. Nad barem zawisła półka na kieliszki i rośliny.</p></div><span class="rcard__n">04</span></div>
-        </article>
-        <article class="rcard">
-          <div class="rcard__img"><img src="img/realizacje/lazienka-turkus.webp" alt="Okrągłe lustro, wzorzysta umywalka i wanna pod oknem z czarnymi szprosami" loading="lazy" decoding="async"></div>
-          <div class="rcard__txt"><div><small>M-Group Invest</small><h3>Turkusowa łazienka</h3><p>Pas turkusowych płytek biegnie od umywalki do wanny. Kolor powtarza się we wzorze na ceramice.</p></div><span class="rcard__n">05</span></div>
-        </article>
-      </div>
+      <div class="real__head"><div><span class="eyebrow">Realizacje</span><h2 class="h2" style="margin-top:18px">Inspiracje dla Twojego projektu</h2></div><div class="real__side"><p>Wybrane wnętrza wykończone przez M-Group Invest.</p><div class="real__nav"><button type="button" data-kar="-1" aria-label="Poprzednia realizacja"><svg aria-hidden="true"><use href="#arr"/></svg></button><button type="button" data-kar="1" aria-label="Następna realizacja"><svg aria-hidden="true"><use href="#arr"/></svg></button></div></div></div>
+    </div>
+    <div class="kar" tabindex="0" role="region" aria-label="Karuzela realizacji">
+      <article class="kar__s"><img src="img/realizacje/salon-aneks.webp" alt="Kremowa sofa, dwa okrągłe stoliki i aneks z białymi oraz drewnianymi frontami" decoding="async"><div class="kar__cap"><h3>Salon z aneksem</h3><div class="kar__more"><p>Jasna podłoga w jodełkę łączy salon z kuchnią. Na ścianie za sofą proste listwy tworzą ramy.</p></div></div></article>
+      <article class="kar__s"><img src="img/realizacje/sypialnia.webp" alt="Łóżko z granatową narzutą, podświetlona tapeta i zabudowa do sufitu" decoding="async"><div class="kar__cap"><h3>Sypialnia z tapetą</h3><div class="kar__more"><p>Ciepłe światło nad drewnianym zagłówkiem podkreśla wzór liści na tapecie.</p></div></div></article>
+      <article class="kar__s"><img src="img/realizacje/lazienka-drewno.webp" alt="Wanna ze szklanym parawanem, umywalka nablatowa i drewniana szafka nad WC" decoding="async"><div class="kar__cap"><h3>Łazienka z drewnem</h3><div class="kar__more"><p>Duże lustro odbija światło z okna. Czarne baterie kontrastują z jasnymi płytkami i drewnianą zabudową.</p></div></div></article>
+      <article class="kar__s"><img src="img/realizacje/salon-bar.webp" alt="Grafitowy narożnik przy oknie i drewniany bar z wysokimi krzesłami" decoding="async"><div class="kar__cap"><h3>Salon z barem</h3><div class="kar__more"><p>Drewniany blat oddziela kuchnię od strefy wypoczynku. Nad barem zawisła półka na kieliszki i rośliny.</p></div></div></article>
+      <article class="kar__s"><img src="img/realizacje/lazienka-turkus.webp" alt="Okrągłe lustro, wzorzysta umywalka i wanna pod oknem z czarnymi szprosami" decoding="async"><div class="kar__cap"><h3>Turkusowa łazienka</h3><div class="kar__more"><p>Pas turkusowych płytek biegnie od umywalki do wanny. Kolor powtarza się we wzorze na ceramice.</p></div></div></article>
     </div>
   </section>
 
@@ -483,13 +458,6 @@ body.hide-nav .promo{transform:translateY(-100%)}
 
   });
 
-  /* REALIZATIONS: cards stack, the one underneath shrinks back */
-  var cards = $$('.rcard');
-  cards.forEach(function(c, i){
-    gsap.from(c.querySelector('.rcard__txt > div'), { y: 40, opacity: 0, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: c, start: 'top 70%' } });
-    if (i < cards.length - 1) gsap.to(c, { scale: .94, ease: 'none', scrollTrigger: { trigger: cards[i + 1], start: 'top bottom', end: 'top 20%', scrub: true } });
-  });
-
   /* headings and blocks */
   $$('.h2').forEach(function(h){ if (h.closest('.offer')) return; gsap.from(h, { y: 50, opacity: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: h, start: 'top 88%' } }); });
   gsap.from('.rv__score b', { yPercent: 40, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.rv', start: 'top 80%' } });
@@ -498,6 +466,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
   gsap.from('.ct-call > *', { y: 40, opacity: 0, duration: 1, stagger: .08, ease: 'expo.out', scrollTrigger: { trigger: '.ct-call', start: 'top 90%' } });
 })();
 </script>
-<script src="wycena.js"></script>
+<script src="wycena.js?v=20261230"></script>
+<script src="realizacje.js?v=20261230"></script>
 </body>
 </html>

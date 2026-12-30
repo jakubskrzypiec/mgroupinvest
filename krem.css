@@ -25,7 +25,6 @@ body :is(h1,h2,h3,h4),body #steps h3,body #form h3,body .plans .info h3{
 body .h2,body #pakiety h2,body #wycena h2{font-size:clamp(33px,4vw,68px)}
 body #wycena h2,body .ct-head h2{font-size:clamp(32px,3.55vw,58px)}
 body .swatch__in h3{font-size:clamp(27px,3.2vw,56px)}
-body .rcard__txt h3{font-size:clamp(26px,2.65vw,44px)}
 body .plans .info h3{font-size:clamp(28px,2.45vw,40px)}
 body #steps h3,body #form h3{font-size:clamp(23px,2vw,32px)}
 .swatch__in small{color:var(--sc,var(--ink))}
@@ -53,9 +52,8 @@ body #steps h3,body #form h3{font-size:clamp(23px,2vw,32px)}
 .hero__copy .eyebrow{font-size:11px}
 .hero__copy{bottom:42px}
 .swatch{padding:18px}
-.swatch__in p,.rcard__txt p{font-size:14px}
+.swatch__in p{font-size:14px}
 .swatch__in .btn{margin-top:14px;height:44px}
-.rcard__n{font-size:40px}
 .ct-head h2,.h2,.about__content h2{overflow-wrap:anywhere}
 body #pakiety h2,body .ct-head h2,body .h2,body .about__content h2{font-size:clamp(26px,8vw,40px)}
 }
@@ -63,7 +61,6 @@ body #pakiety h2,body .ct-head h2,body .h2,body .about__content h2{font-size:cla
 body main :is(h1,h2,h3),.foot h4{font-weight:700!important;letter-spacing:-.026em!important;word-spacing:.075em}
 body main .hero h1{font-weight:800!important}
 .photo-slot{background:#eeeae4;border-radius:8px}
-.rcard .photo-slot{background:#96897c24}
 
 .srow{padding:clamp(38px,6vw,94px) 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
 .srow a{display:grid;place-items:center;perspective:900px;min-height:96px;font-size:clamp(21px,2.4vw,48px);font-weight:700;letter-spacing:-.04em;text-transform:uppercase;line-height:1}
@@ -96,5 +93,3 @@ body main .hero h1{font-weight:800!important}
 .about__content>div:first-child{container-type:inline-size}
 body main .about__content h2{font-size:min(8.1cqw,52px);line-height:1.08;text-wrap:nowrap}
 .about__content .eyebrow{display:flex}
-.rcard__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-@media(max-width:600px){.rcard{height:auto;grid-template-rows:auto auto}.rcard__img{aspect-ratio:4/3}.rcard__txt{gap:20px;padding:20px}.rcard__txt p{margin-top:10px}}

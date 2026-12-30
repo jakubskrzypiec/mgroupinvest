@@ -11,8 +11,18 @@ const plans=[
 ];
 const money=n=>new Intl.NumberFormat('pl-PL').format(n)+' zł';
 
-get('.plans').innerHTML=plans.map(([name,,who,list])=>`
+const tags=['Pod sprzedaż','Pod wynajem','Do zamieszkania','Indywidualnie'];
+const icons=[
+ 'M4 3h13v5H4zM17 5.5h3v5h-8V14M10.5 14h3v7h-3z',
+ 'M3 11a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0M12 11h9v3.5M17.5 11v2.5',
+ 'M5 11V7q0-3 3-3h8q3 0 3 3v4M5 19v2m14-2v2M2 17v-5a2 2 0 014 0v3h12v-3a2 2 0 014 0v5q0 2-2 2H4q-2 0-2-2Z',
+ 'M7 4h10l4 5.5L12 21 3 9.5zM3 9.5h18M9 9.5 12 21l3-11.5L12 4z'
+];
+const photos=['salon-aneks','lazienka-turkus','lazienka-drewno','salon-bar'];
+get('.plans').innerHTML=plans.map(([name,,who,list],i)=>`
  <article class="info">
+  <div class="info__bg" aria-hidden="true"><img src="img/realizacje/${photos[i]}.webp" alt="" loading="lazy" decoding="async"></div>
+  <span class="info__tag">${tags[i]}</span><svg class="info__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[i]}"/></svg>
   <h3>${name}</h3><p>${who}</p>
   <ul>${list.map(item=>'<li>'+item+'</li>').join('')}</ul>
   <a href="#wycena" class="btn" aria-label="Wyceń pakiet ${name}">Wyceń pakiet</a>
