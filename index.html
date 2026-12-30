@@ -211,9 +211,9 @@ body.hide-nav .promo{transform:translateY(-100%)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
-<link rel="stylesheet" href="wycena.css">
-<link rel="stylesheet" href="krem.css?v=20261230">
-<link rel="stylesheet" href="szklo.css?v=20261230">
+<link rel="stylesheet" href="wycena.css?v=20261230b">
+<link rel="stylesheet" href="krem.css?v=20261230b">
+<link rel="stylesheet" href="szklo.css?v=20261230b">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol></svg>
@@ -297,15 +297,16 @@ body.hide-nav .promo{transform:translateY(-100%)}
   <!-- REALIZATIONS -->
   <section class="real" id="realizacje">
     <div class="wrap">
-      <div class="real__head"><div><span class="eyebrow">Realizacje</span><h2 class="h2" style="margin-top:18px">Inspiracje dla Twojego projektu</h2></div><div class="real__side"><p>Wybrane wnętrza wykończone przez M-Group Invest.</p><div class="real__nav"><button type="button" data-kar="-1" aria-label="Poprzednia realizacja"><svg aria-hidden="true"><use href="#arr"/></svg></button><button type="button" data-kar="1" aria-label="Następna realizacja"><svg aria-hidden="true"><use href="#arr"/></svg></button></div></div></div>
+      <div class="real__head"><span class="eyebrow">Realizacje</span><h2 class="h2" style="margin-top:18px">Inspiracje dla Twojego projektu</h2></div>
     </div>
-    <div class="kar" tabindex="0" role="region" aria-label="Karuzela realizacji">
-      <article class="kar__s"><img src="img/realizacje/salon-aneks.webp" alt="Kremowa sofa, dwa okrągłe stoliki i aneks z białymi oraz drewnianymi frontami" decoding="async"><div class="kar__cap"><h3>Salon z aneksem</h3><div class="kar__more"><p>Jasna podłoga w jodełkę łączy salon z kuchnią. Na ścianie za sofą proste listwy tworzą ramy.</p></div></div></article>
-      <article class="kar__s"><img src="img/realizacje/sypialnia.webp" alt="Łóżko z granatową narzutą, podświetlona tapeta i zabudowa do sufitu" decoding="async"><div class="kar__cap"><h3>Sypialnia z tapetą</h3><div class="kar__more"><p>Ciepłe światło nad drewnianym zagłówkiem podkreśla wzór liści na tapecie.</p></div></div></article>
-      <article class="kar__s"><img src="img/realizacje/lazienka-drewno.webp" alt="Wanna ze szklanym parawanem, umywalka nablatowa i drewniana szafka nad WC" decoding="async"><div class="kar__cap"><h3>Łazienka z drewnem</h3><div class="kar__more"><p>Duże lustro odbija światło z okna. Czarne baterie kontrastują z jasnymi płytkami i drewnianą zabudową.</p></div></div></article>
-      <article class="kar__s"><img src="img/realizacje/salon-bar.webp" alt="Grafitowy narożnik przy oknie i drewniany bar z wysokimi krzesłami" decoding="async"><div class="kar__cap"><h3>Salon z barem</h3><div class="kar__more"><p>Drewniany blat oddziela kuchnię od strefy wypoczynku. Nad barem zawisła półka na kieliszki i rośliny.</p></div></div></article>
-      <article class="kar__s"><img src="img/realizacje/lazienka-turkus.webp" alt="Okrągłe lustro, wzorzysta umywalka i wanna pod oknem z czarnymi szprosami" decoding="async"><div class="kar__cap"><h3>Turkusowa łazienka</h3><div class="kar__more"><p>Pas turkusowych płytek biegnie od umywalki do wanny. Kolor powtarza się we wzorze na ceramice.</p></div></div></article>
+    <div class="kar" role="group" aria-label="Realizacje, przeciągnij w bok">
+      <button type="button" class="kar__s"><span class="kar__img"><img src="img/realizacje/salon-aneks.webp" alt="Kremowa sofa, dwa okrągłe stoliki i aneks z białymi oraz drewnianymi frontami" decoding="async"></span><span class="kar__t">Salon z aneksem</span></button>
+      <button type="button" class="kar__s"><span class="kar__img"><img src="img/realizacje/sypialnia.webp" alt="Łóżko z granatową narzutą, podświetlona tapeta i zabudowa do sufitu" decoding="async"></span><span class="kar__t">Sypialnia z tapetą</span></button>
+      <button type="button" class="kar__s"><span class="kar__img"><img src="img/realizacje/lazienka-drewno.webp" alt="Wanna ze szklanym parawanem, umywalka nablatowa i drewniana szafka nad WC" decoding="async"></span><span class="kar__t">Łazienka z drewnem</span></button>
+      <button type="button" class="kar__s"><span class="kar__img"><img src="img/realizacje/salon-bar.webp" alt="Grafitowy narożnik przy oknie i drewniany bar z wysokimi krzesłami" decoding="async"></span><span class="kar__t">Salon z barem</span></button>
+      <button type="button" class="kar__s"><span class="kar__img"><img src="img/realizacje/lazienka-turkus.webp" alt="Okrągłe lustro, wzorzysta umywalka i wanna pod oknem z czarnymi szprosami" decoding="async"></span><span class="kar__t">Turkusowa łazienka</span></button>
     </div>
+    <dialog class="foto" aria-label="Podgląd realizacji"><img alt=""><div><button type="button" data-foto="-1" aria-label="Poprzednie zdjęcie">←</button><strong></strong><button type="button" data-foto="1" aria-label="Następne zdjęcie">→</button></div><button type="button" class="foto__x" aria-label="Zamknij">✕</button></dialog>
   </section>
 
 <section id="pakiety" class="wrap">
@@ -466,7 +467,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
   gsap.from('.ct-call > *', { y: 40, opacity: 0, duration: 1, stagger: .08, ease: 'expo.out', scrollTrigger: { trigger: '.ct-call', start: 'top 90%' } });
 })();
 </script>
-<script src="wycena.js?v=20261230"></script>
-<script src="realizacje.js?v=20261230"></script>
+<script src="wycena.js?v=20261230b"></script>
+<script src="realizacje.js?v=20261230b"></script>
 </body>
 </html>

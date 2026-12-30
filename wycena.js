@@ -18,7 +18,7 @@ const icons=[
  'M5 11V7q0-3 3-3h8q3 0 3 3v4M5 19v2m14-2v2M2 17v-5a2 2 0 014 0v3h12v-3a2 2 0 014 0v5q0 2-2 2H4q-2 0-2-2Z',
  'M7 4h10l4 5.5L12 21 3 9.5zM3 9.5h18M9 9.5 12 21l3-11.5L12 4z'
 ];
-const photos=['salon-aneks','lazienka-turkus','lazienka-drewno','salon-bar'];
+const photos=['salon-aneks','sypialnia','lazienka-drewno','salon-bar'];
 get('.plans').innerHTML=plans.map(([name,,who,list],i)=>`
  <article class="info">
   <div class="info__bg" aria-hidden="true"><img src="img/realizacje/${photos[i]}.webp" alt="" loading="lazy" decoding="async"></div>
@@ -107,34 +107,3 @@ get('#form').onsubmit=e=>{
 };
 render();
 
-// Each visible row unfolds independently, including on narrow screens.
-if (window.gsap && window.ScrollTrigger) {
- gsap.matchMedia().add({
-   wide:'(min-width:1101px)',medium:'(min-width:601px) and (max-width:1100px)',
-   narrow:'(max-width:600px)',reduce:'(prefers-reduced-motion:reduce)',mouse:'(hover:hover) and (pointer:fine)'
- },({conditions})=>{
-   if(conditions.reduce)return;
-   const cols=conditions.wide?4:conditions.medium?2:1;
-   const events=new AbortController();
-   all('.plans .info').forEach((card,i)=>{
-     const col=i%cols,side=col-(cols-1)/2;
-     gsap.fromTo(card,{
-       '--x':(-side*112)+'px','--y':cols===1?'55px':'104px',
-       '--z':cols===1?'-270px':'-760px','--turn':(cols===1?12:-side*31)+'deg'
-     },{
-       '--x':'0px','--y':'0px','--z':'0px','--turn':'0deg',ease:'power1.inOut',
-       scrollTrigger:{trigger:card.parentElement,start:()=>card.offsetTop+' '+(100-col*2)+'%',end:()=>card.offsetTop+' '+(cols===1?49:33-col*3)+'%',scrub:.38,invalidateOnRefresh:true}
-     });
-     if(!conditions.mouse)return;
-     const lean=gsap.quickTo(card,'--lean',{duration:.45}),tilt=gsap.quickTo(card,'--tilt',{duration:.45});
-     card.style.setProperty('--tilt','0');card.style.setProperty('--lean','0');
-     card.addEventListener('pointermove',ev=>{
-       const r=card.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;
-       lean((x-.5)*12);tilt((.5-y)*9);
-       card.style.setProperty('--light-x',x*100+'%');card.style.setProperty('--light-y',y*100+'%');
-     },{signal:events.signal});
-     card.addEventListener('pointerleave',()=>{lean(0);tilt(0);card.style.removeProperty('--light-x');card.style.removeProperty('--light-y')},{signal:events.signal});
-   });
-   return ()=>events.abort();
- });
-}

@@ -89,8 +89,7 @@
 .contact .form__send p{max-width:26ch}
 @media(max-width:1050px){.contact-list{grid-template-columns:1fr;gap:14px}}
 @media(max-width:600px){.contact .form__send p{max-width:none;text-align:center;width:100%}.ct-call{margin-top:14px}}
-.plans .info{padding:clamp(22px,2vw,34px);min-height:clamp(465px,34vw,520px);border:1px solid #ded8d0;color:var(--navy);transition:box-shadow .25s,transform .25s}
-.plans .info:hover{box-shadow:0 12px 30px #402b2015;transform:translateY(-3px)}
+.plans .info{padding:clamp(22px,2vw,34px);min-height:clamp(465px,34vw,520px);border:1px solid #ded8d0;color:var(--navy)}
 .plans .info h3{margin-top:10px;font-size:clamp(34px,2.9vw,46px);line-height:1.15;font-weight:600;letter-spacing:-.04em}
 .plans .info p{color:var(--ink2);margin:14px 0 24px;min-height:4.5em;line-height:1.5;text-wrap:pretty}
 .plans .info ul{padding:0 0 30px;border:0;font-size:16px;font-weight:500}
@@ -104,7 +103,6 @@
 @media(prefers-reduced-motion:reduce){.flat,.flat button{transition:none}}
 #pakiety{--blue:#574b40;--navy:#29251f;--ink:#25231f;--ink2:#615c55;--paper:#f8f7f4}
 #pakiety .info{border-color:#e4e0da;background:var(--paper)}
-#pakiety .info:hover{box-shadow:0 12px 30px #44362912}
 #pakiety .info li{border-color:#dedbd5;font-weight:400;padding:13px 0}
 #pakiety .info .btn{background:#39342f}
 #pakiety .info .btn:before{background:#655649}
