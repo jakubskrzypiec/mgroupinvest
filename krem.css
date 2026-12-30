@@ -20,7 +20,7 @@ body :is(h1,h2,h3,h4),body #steps h3,body #form h3,body .plans .info h3{
 .hero__copy .eyebrow{color:#f3e5d6}
 .hero__aside{text-shadow:0 1px 5px #24170f}
 .about__content .photo-slot{width:100%;height:min(68vh,620px);border-radius:8px;object-fit:cover}
-.opanel__photo .photo-slot,.rcard__img .photo-slot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.opanel__photo .photo-slot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .opanel__num{color:#49372828}
 body .h2,body #pakiety h2,body #wycena h2{font-size:clamp(33px,4vw,68px)}
 body #wycena h2,body .ct-head h2{font-size:clamp(32px,3.55vw,58px)}
@@ -96,4 +96,5 @@ body main .hero h1{font-weight:800!important}
 .about__content>div:first-child{container-type:inline-size}
 body main .about__content h2{font-size:min(8.1cqw,52px);line-height:1.08;text-wrap:nowrap}
 .about__content .eyebrow{display:flex}
-.rcard .photo-slot{background:#f4f2ef}
+.rcard__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:600px){.rcard{height:auto;grid-template-rows:auto auto}.rcard__img{aspect-ratio:4/3}.rcard__txt{gap:20px;padding:20px}.rcard__txt p{margin-top:10px}}
