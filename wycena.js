@@ -11,19 +11,9 @@ const plans=[
 ];
 const money=n=>new Intl.NumberFormat('pl-PL').format(n)+' zł';
 
-const tags=['Pod sprzedaż','Pod wynajem','Do zamieszkania','Indywidualnie'];
-const icons=[
- 'M4 3h13v5H4zM17 5.5h3v5h-8V14M10.5 14h3v7h-3z',
- 'M3 11a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0M12 11h9v3.5M17.5 11v2.5',
- 'M5 11V7q0-3 3-3h8q3 0 3 3v4M5 19v2m14-2v2M2 17v-5a2 2 0 014 0v3h12v-3a2 2 0 014 0v5q0 2-2 2H4q-2 0-2-2Z',
- 'M7 4h10l4 5.5L12 21 3 9.5zM3 9.5h18M9 9.5 12 21l3-11.5L12 4z'
-];
-const photos=['salon-aneks','sypialnia','lazienka-drewno','salon-bar'];
-get('.plans').innerHTML=plans.map(([name,,who,list],i)=>`
+get('.plans').innerHTML=plans.map(([name,,who,list])=>`
  <article class="info">
-  <div class="info__bg" aria-hidden="true"><img src="img/realizacje/${photos[i]}.webp" alt="" loading="lazy" decoding="async"></div>
-  <span class="info__tag">${tags[i]}</span><svg class="info__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[i]}"/></svg>
-  <h3>${name}</h3><p>${who}</p>
+  <div class="info__head"><h3>${name}</h3><p>${who}</p></div>
   <ul>${list.map(item=>'<li>'+item+'</li>').join('')}</ul>
   <a href="#wycena" class="btn" aria-label="Wyceń pakiet ${name}">Wyceń pakiet</a>
  </article>`).join('');
@@ -33,24 +23,15 @@ let step=0;
 
  steps[i+1].innerHTML+=items.map((item,j)=>`<label class="opt"><input type="${i===2?'checkbox':'radio'}" name="choice${i}" value="${j}" ${(i===0&&j===2)||(i===1&&!j)?'checked':''}>${item}</label>`).join('');
 });
-const spots=[
- ['Łazienka','Odświeżenie ścian','Płytki i montaż ceramiki','Prysznic walk-in','Duży format i odpływ liniowy'],
- ['Oświetlenie','Pozostaje istniejące','Montaż podstawowych opraw','Oświetlenie strefowe','Oświetlenie strefowe i LED'],
- ['Podłogi','Panele i listwy PCV','Panele winylowe','Winyl i listwy MDF','Deska warstwowa'],
- ['Ściany','Dwukrotne malowanie','Gładź i jeden kolor','Gładź i trzy kolory','Okładziny dekoracyjne'],
- ['Drzwi','Pozostają istniejące','Pozostają istniejące','Drzwi z ościeżnicami','Drzwi z ukrytymi zawiasami']
-];
 const layouts=[
  {min:40,position:'0% 0%',label:'2 pokoje',description:'Salon i sypialnia'},
  {min:68,position:'0% 100%',label:'3 pokoje',description:'Salon i dwie sypialnie'},
  {min:100,position:'100% 100%',label:'4 pokoje',description:'Salon, dwie sypialnie i gabinet'},
- {min:125,position:'100% 0%',label:'5 pokoi',description:'Salon, trzy sypialnie i gabinet',pins:[[59,21],[27,23],[37,44],[81,76],[48,14]]}
+ {min:125,position:'100% 0%',label:'5 pokoi',description:'Salon, trzy sypialnie i gabinet'}
 ];
-const pins=[[79,20],[15,67],[35,43],[81,76],[57,14]];
-let pin=0,report='';
+let report='';
 const flat=get('.flat'),wizard=get('#wizard'),prev=get('#prev'),next=get('#next'),brief=get('#brief');
 flat.insertAdjacentHTML('beforebegin','<div class="layout-label" aria-live="polite"></div>');
-flat.innerHTML=spots.map(([name],i)=>`<button aria-label="${name}" title="${name}">${i+1}</button>`).join('');
 const choice=i=>+get('[name=choice'+i+']:checked').value;
 function render(){
  const m=+slider.value,idx=choice(0),[name,rate]=plans[idx];
@@ -58,10 +39,6 @@ function render(){
  flat.style.backgroundPosition=layout.position;
  flat.setAttribute('aria-label',layout.description);
  get('.layout-label').textContent=layout.label+' · '+layout.description;
- all('.flat button').forEach((b,j)=>{
- const [x,y]=(layout.pins||pins)[j];b.style.left=x+'%';b.style.top=y+'%';b.setAttribute('aria-pressed',j===pin);
- });
- get('.legend').innerHTML='<b>'+spots[pin][0]+'</b> · '+spots[pin][idx+1]+' <small>Pakiet '+name+'</small>';
  const weeks=Math.ceil(m/15)+idx,items=all('[name=choice2]:checked').map(el=>extras[el.value]);
  const total=m*rate+items.reduce((sum,[,cost])=>sum+(cost||120*m),0);
  get('.meters output').textContent=m+' m²';
@@ -83,10 +60,9 @@ function move(n){
  if(window.__lenis)window.__lenis.scrollTo(target,{offset:-90});else target.scrollIntoView();
  }
 }
-all('.flat button').forEach((b,i)=>b.onclick=()=>{pin=i;render()});
 wizard.oninput=render;
 prev.onclick=()=>move(step-1);
-get('#restart').onclick=()=>{wizard.reset();pin=0;move(0)};
+get('#restart').onclick=()=>{wizard.reset();move(0)};
 wizard.onsubmit=e=>{
  e.preventDefault();
  if(step<5)return move(step+1);

@@ -60,17 +60,11 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .hero__media img,.hero__media video{width:100%;height:100%;object-fit:cover}
 .hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,17,10,.78) 0%,rgba(26,17,10,.35) 45%,rgba(26,17,10,0) 70%),linear-gradient(0deg,rgba(26,17,10,.6),rgba(26,17,10,0) 45%)}
 .hero__copy{position:absolute;left:var(--pad);bottom:clamp(36px,7vh,80px);max-width:760px;z-index:2}
-.hero__copy .eyebrow{color:var(--sand)}
 .hero h1{font-size:clamp(46px,7.2vw,118px);font-weight:600;letter-spacing:-.03em;line-height:.94;margin-top:18px}
 .hero h1 .l{display:block;overflow:hidden;padding-bottom:.16em;margin-bottom:-.1em}
 .hero h1 .l>span{display:block}
 .hero__sub{font-size:clamp(16px,1.3vw,19px);margin-top:20px;max-width:46ch;color:rgba(255,255,255,.9)}
 .hero__acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.hero__aside{position:absolute;right:var(--pad);bottom:clamp(36px,7vh,80px);z-index:2;display:flex;flex-direction:column;align-items:flex-end;gap:6px;text-align:right;font-size:13px;color:rgba(255,255,255,.85)}
-.hero__stars{font-size:14px;letter-spacing:3px;color:#fff}
-.hero__score{font-size:clamp(26px,2.2vw,34px);font-weight:600;letter-spacing:-.02em;line-height:1}
-.hero__area{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
-.hero__area span{padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);font-weight:600;font-size:13px}
 
 /* ---------- ABOUT ---------- */
 .about__content{background:#fff;display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:clamp(30px,5vw,90px);padding:120px max(var(--pad),calc((100% - var(--max)) / 2 + var(--pad))) 50px;}
@@ -104,7 +98,6 @@ body.hide-nav .promo{transform:translateY(-100%)}
 @keyframes hint{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
 .swatch{position:relative;align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,4vw,64px);color:var(--ink)}
 .swatch__paint{position:absolute;inset:0;background:var(--pc);clip-path:inset(0 0 100% 0)}
-.swatch__paint::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(255,255,255,.07) 0 3px,rgba(0,0,0,.03) 3px 9px);mix-blend-mode:soft-light}
 .swatch__in{position:relative;z-index:2}
 .swatch__in small{font-size:14px;font-weight:600;letter-spacing:.12em;color:var(--sc,var(--navy))}
 .swatch__in h3{font-size:clamp(34px,4vw,64px);font-weight:600;letter-spacing:-.03em;line-height:1;margin-top:14px;color:var(--tc,var(--ink))}
@@ -112,11 +105,12 @@ body.hide-nav .promo{transform:translateY(-100%)}
 .swatch__in ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .swatch__in li{padding:8px 12px;border-radius:999px;font-size:13px;font-weight:600;background:rgba(255,255,255,.55);color:var(--ink)}
 .swatch__in .btn{margin-top:26px}
-.roller{position:absolute;z-index:3;left:-14px;right:-14px;top:0;height:64px;margin-top:-32px;pointer-events:none;opacity:0}
-.roller__nap{position:absolute;inset:0;border-radius:32px;background:var(--pc);box-shadow:inset 0 -10px 14px rgba(0,0,0,.18),inset 0 8px 10px rgba(255,255,255,.25),0 12px 24px rgba(0,0,0,.18)}
-.roller__nap::after{content:"";position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(180deg,rgba(0,0,0,.09) 0 2px,transparent 2px 7px);background-position:0 var(--rot,0px)}
-.roller__end{position:absolute;right:-10px;top:50%;width:16px;height:22px;margin-top:-11px;border-radius:4px;background:#9AA3B2}
-.roller__arm{position:absolute;right:-6px;bottom:50%;width:120px;height:160px}
+.roller{position:absolute;z-index:3;left:-10px;right:-10px;top:0;height:44px;margin-top:-22px;pointer-events:none;--metal:#8d7a6b}
+.roller__nap{position:absolute;inset:0;border-radius:7px;overflow:hidden;background:repeating-linear-gradient(180deg,#0000000d 0 1px,transparent 1px 6px) 0 var(--rot,0px),var(--pc);box-shadow:0 14px 22px -10px #2b1f1959}
+.roller__nap::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000001f,#ffffff38 30%,transparent 52%,#00000038)}
+.roller__frame{position:absolute;left:50%;right:-15px;bottom:20px;height:58px;border:solid var(--metal);border-width:4px 4px 4px 0;border-radius:0 9px 9px 0;clip-path:polygon(0 0,100% 0,100% 100%,calc(100% - 17px) 100%,calc(100% - 17px) 12px,0 12px)}
+.roller__stem{position:absolute;left:50%;bottom:74px;width:4px;height:30px;margin-left:-2px;background:var(--metal)}
+.roller__grip{position:absolute;left:50%;bottom:100px;width:18px;height:104px;margin-left:-9px;border-radius:7px 7px 5px 5px;background:linear-gradient(90deg,#2b1f19,#5a3f30 45%,#2b1f19)}
 .opanel__photo{position:relative;align-self:stretch;display:flex;overflow:hidden;border-radius:6px;clip-path:inset(0 0 0 100% round 6px)}
 .opanel__photo .ph{flex:1}
 .opanel__num{position:absolute;right:18px;bottom:6px;font-size:clamp(70px,9vw,150px);font-weight:600;letter-spacing:-.03em;line-height:1;color:rgba(64,43,32,.14)}
@@ -186,13 +180,11 @@ body.hide-nav .promo{transform:translateY(-100%)}
 @media (max-width:1000px){
   .nav__links{display:none}
   .burger{display:block}
-  .hero__aside{display:none}
   .hbar div{font-size:0}
   .hcap{bottom:clamp(80px,13vh,120px)}
   .about__card{right:var(--pad);left:var(--pad);width:auto}
   .opanel{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding:110px var(--pad) 70px;gap:16px}
   .opanel--intro{width:100vw;grid-template-rows:auto}
-  .opanel--intro > div:last-child{display:none}
   .swatch{padding:26px}
   .rv{grid-template-columns:1fr}
   .about__content{grid-template-columns:1fr;align-content:center;padding-top:100px;gap:20px}
@@ -207,13 +199,12 @@ body.hide-nav .promo{transform:translateY(-100%)}
   .frow,.fgrid{grid-template-columns:1fr}
   .anno--tr,.anno--br{display:none}
 
-  .roller__arm{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
-<link rel="stylesheet" href="wycena.css?v=20261230b">
-<link rel="stylesheet" href="krem.css?v=20261230b">
-<link rel="stylesheet" href="szklo.css?v=20261230b">
+<link rel="stylesheet" href="wycena.css?v=20261230c">
+<link rel="stylesheet" href="krem.css?v=20261230c">
+<link rel="stylesheet" href="szklo.css?v=20261230c">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol></svg>
@@ -230,22 +221,22 @@ body.hide-nav .promo{transform:translateY(-100%)}
   <section class="hero" id="hero">
     <div class="hero__media"><img src="img/salon.webp" fetchpriority="high" alt="Jasny salon z kremową sofą i aneksem kuchennym w drewnie orzechowym"></div>
     <div class="hero__copy">
-      <span class="eyebrow">Firma budowlana &amp; Biuro projektowe</span>
       <h1><span class="l"><span>Od projektu</span></span><span class="l"><span>do realizacji</span></span></h1>
       <p class="hero__sub">Projektujemy i wykańczamy wnętrza, adaptujemy poddasza, ocieplamy i wykonujemy elewacje. Umów się na bezpłatną wycenę.</p>
       <div class="hero__acts"><a href="#kontakt" class="btn">Bezpłatna wycena</a><a href="#realizacje" class="btn btn--ghost">Zobacz realizacje</a></div>
     </div>
-    <div class="hero__aside"><span class="hero__score">5/5</span><span class="hero__stars">★★★★★</span><span>Ocena naszych klientów</span></div>
   </section>
 
   <!-- ABOUT -->
   <section class="about" id="o-nas">
       <div class="about__content">
         <div>
-          <span class="eyebrow">Poznaj naszą firmę</span>
-          <h2>Zespół zajmujący się<br> projektem i realizacją</h2>
+          <div><span class="eyebrow">Poznaj naszą firmę</span>
+          <h2>Zespół zajmujący się<br> projektem i realizacją</h2></div>
+          <div class="about__txt">
           <p>Jesteśmy firmą specjalizującą się w projektowaniu wnętrz oraz kompleksowej realizacji wymarzonych przestrzeni życiowych i biurowych. Łączymy kreatywność, zaawansowane rozwiązania projektowe i profesjonalną realizację.</p>
           <p>W 2022 roku narodziła się firma M-Group Invest, ale jej korzenie sięgają roku 2012/2013. Nasz zespół zawsze słucha Twoich pomysłów i pomaga Ci je zrealizować.</p>
+          </div>
         </div>
         <div class="photo-slot" aria-hidden="true"></div>
       </div>
@@ -258,7 +249,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
         <div class="opanel opanel--intro">
           <div>
             <span class="eyebrow">Nasza oferta</span>
-            <h2 class="h2" style="margin-top:18px">Wszystko, czego potrzebuje Twój dom</h2>
+            <h2 class="h2" style="margin-top:18px">Wszystko, czego<br>potrzebuje Twój dom</h2>
             <div class="oline"><span>PROJEKTY</span><i>|</i><span>WNĘTRZA</span><i>|</i><span>ELEWACJE</span></div>
             <p>Od wizualizacji 3D, przez kompleksowe wykończenie, po ocieplenie i nową elewację — jedna firma na każdym etapie.</p>
             <div class="ohint">Przewijaj <span></span></div>
@@ -266,25 +257,25 @@ body.hide-nav .promo{transform:translateY(-100%)}
 
         </div>
         <div class="opanel" style="--pc:#765641;--tc:#fff;--sc:#fff">
-          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#402b20"/></svg></div>
+          <div class="swatch"><div class="swatch__paint"></div><div class="roller" aria-hidden="true"><i class="roller__grip"></i><i class="roller__stem"></i><i class="roller__frame"></i><div class="roller__nap"></div></div>
             <div class="swatch__in"><small>01 — PROJEKT</small><h3>Wykonanie projektu wnętrza</h3><p>Tworzymy niepowtarzalne wnętrza, które inspirują, relaksują i spełniają funkcjonalne wymagania.</p><a href="#kontakt" class="btn btn--white">Zapytaj o projekt <svg><use href="#arr"/></svg></a></div>
           </div>
           <div class="opanel__photo"><div class="photo-slot" aria-hidden="true"></div><span class="opanel__num">01</span></div>
         </div>
         <div class="opanel" style="--pc:#dfceba">
-          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#402b20"/></svg></div>
+          <div class="swatch"><div class="swatch__paint"></div><div class="roller" aria-hidden="true"><i class="roller__grip"></i><i class="roller__stem"></i><i class="roller__frame"></i><div class="roller__nap"></div></div>
             <div class="swatch__in"><small>02 — WNĘTRZA</small><h3>Realizacja i wykończenie</h3><p>Dzięki kompleksowemu wykańczaniu wnętrz nie musisz się martwić żadnym etapem remontu. Zapewniamy eleganckie i funkcjonalne wnętrza.</p><a href="#kontakt" class="btn">Zapytaj o wykończenie <svg><use href="#arr"/></svg></a></div>
           </div>
           <div class="opanel__photo"><div class="photo-slot" aria-hidden="true"></div><span class="opanel__num">02</span></div>
         </div>
         <div class="opanel" style="--pc:#e6e1d9">
-          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#402b20"/></svg></div>
+          <div class="swatch"><div class="swatch__paint"></div><div class="roller" aria-hidden="true"><i class="roller__grip"></i><i class="roller__stem"></i><i class="roller__frame"></i><div class="roller__nap"></div></div>
             <div class="swatch__in"><small>03 — PODDASZA</small><h3>Adaptacje poddaszy</h3><p>Lepsza izolacja termiczna i akustyczna poddasza — kompleksowe rozwiązania z wykorzystaniem wełny mineralnej.</p><a href="#kontakt" class="btn">Zapytaj o poddasze <svg><use href="#arr"/></svg></a></div>
           </div>
           <div class="opanel__photo"><div class="photo-slot" aria-hidden="true"></div><span class="opanel__num">03</span></div>
         </div>
         <div class="opanel" style="--pc:#402b20;--tc:#fff;--sc:#fff">
-          <div class="swatch"><div class="swatch__paint"></div><div class="roller"><div class="roller__nap"></div><i class="roller__end"></i><svg class="roller__arm" viewBox="0 0 120 160" fill="none"><path d="M8 152 V120 H70 V40" stroke="#9AA3B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="0" width="24" height="56" rx="10" fill="#765641"/></svg></div>
+          <div class="swatch"><div class="swatch__paint"></div><div class="roller" aria-hidden="true"><i class="roller__grip"></i><i class="roller__stem"></i><i class="roller__frame"></i><div class="roller__nap"></div></div>
             <div class="swatch__in"><small>04 — ELEWACJE</small><h3>Ocieplenia i elewacje</h3><p>Kompleksowe ocieplanie i wykańczanie elewacji. Twój dom zyska wyższą wartość, nowoczesny wygląd i lepszą izolację.</p><a href="#kontakt" class="btn btn--white">Zapytaj o elewację <svg><use href="#arr"/></svg></a></div>
           </div>
           <div class="opanel__photo"><div class="photo-slot" aria-hidden="true"></div><span class="opanel__num">04</span></div>
@@ -297,7 +288,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
   <!-- REALIZATIONS -->
   <section class="real" id="realizacje">
     <div class="wrap">
-      <div class="real__head"><span class="eyebrow">Realizacje</span><h2 class="h2" style="margin-top:18px">Inspiracje dla Twojego projektu</h2></div>
+      <div class="real__head"><h2 class="h2">Realizacje</h2></div>
     </div>
     <div class="kar" role="group" aria-label="Realizacje, przeciągnij w bok">
       <button type="button" class="kar__s"><span class="kar__img"><img src="img/realizacje/salon-aneks.webp" alt="Kremowa sofa, dwa okrągłe stoliki i aneks z białymi oraz drewnianymi frontami" decoding="async"></span><span class="kar__t">Salon z aneksem</span></button>
@@ -318,8 +309,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
 <div class="wrap quote">
 <div class="model"><span class="eyebrow">Kalkulator remontu</span>
 <h2 class="h2">Policz koszt swojego remontu</h2>
-<div class="flat" role="group" aria-label="Poglądowa makieta mieszkania"></div>
-<div class="legend" aria-live="polite"></div></div>
+<div class="flat" role="img" aria-label="Poglądowa makieta mieszkania"></div></div>
 <form id="wizard">
 <div class="qstep"></div><progress max="5" value="1"></progress>
 <div id="steps">
@@ -446,14 +436,14 @@ body.hide-nav .promo{transform:translateY(-100%)}
     var nap = roller.querySelector('.roller__nap');
     var isFirst = firstPaint; firstPaint = false;
     /* the first roller starts the moment the section pins, the rest when their panel slides in */
-    var st = { trigger: p, containerAnimation: hTween, start: isFirst ? function(){ return 'left ' + Math.min(95, intro.offsetWidth / innerWidth * 100 + 1) + '%'; } : 'left 80%', end: isFirst ? 'left 0%' : 'left 5%', scrub: true };
+    var st = { trigger: p, containerAnimation: hTween, start: isFirst ? function(){ return 'left ' + Math.min(95, intro.offsetWidth / innerWidth * 100 + 1) + '%'; } : 'left 80%', end: isFirst ? 'left 0%' : 'left 5%', scrub: .5 };
     gsap.timeline({ scrollTrigger: st })
-      .set(roller, { opacity: 1 }, 0)
-      .fromTo(paint, { clipPath: 'inset(0% 0% 100% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', duration: 1 }, 0)
-      .fromTo(roller, { top: '0%' }, { top: '100%', ease: 'none', duration: 1 }, 0)
-      .fromTo(nap, { '--rot': '0px' }, { '--rot': '420px', ease: 'none', duration: 1 }, 0)
-      .to(roller, { opacity: 0, y: 40, duration: .15 }, 1)
-      .from(inner.children, { opacity: 0, y: 30, stagger: .06, duration: .3 }, .35);
+      .fromTo(paint, { clipPath: 'inset(0% 0% 100% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'sine.inOut', duration: .75 }, .03)
+      .fromTo(roller, { top: '0%' }, { top: '100%', ease: 'sine.inOut', duration: .75 }, .03)
+      .fromTo(nap, { '--rot': '0px' }, { '--rot': '640px', ease: 'sine.inOut', duration: .75 }, .03)
+      .to(roller, { opacity: 0, duration: .04 }, .78)
+      /* the text shows only where the paint has already dried */
+      .fromTo(inner.children, { opacity: 0, y: 18 }, { opacity: 1, y: 0, stagger: .05, duration: .2, ease: 'power2.out' }, innerWidth > 1000 ? .52 : .74);
     gsap.timeline({ scrollTrigger: { trigger: p, containerAnimation: hTween, start: 'left 70%', end: 'left 10%', scrub: true } })
       .to(photo, { clipPath: 'inset(0% 0% 0% 0% round 6px)', ease: 'none' }, 0)
 
@@ -467,7 +457,7 @@ body.hide-nav .promo{transform:translateY(-100%)}
   gsap.from('.ct-call > *', { y: 40, opacity: 0, duration: 1, stagger: .08, ease: 'expo.out', scrollTrigger: { trigger: '.ct-call', start: 'top 90%' } });
 })();
 </script>
-<script src="wycena.js?v=20261230b"></script>
-<script src="realizacje.js?v=20261230b"></script>
+<script src="wycena.js?v=20261230c"></script>
+<script src="realizacje.js?v=20261230c"></script>
 </body>
 </html>
