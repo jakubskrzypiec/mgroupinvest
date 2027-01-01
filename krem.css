@@ -53,7 +53,7 @@ body #steps h3,body #form h3{font-size:clamp(23px,2vw,32px)}
 .ct-head h2,.h2,.about__content h2{overflow-wrap:anywhere}
 body #pakiety h2,body .ct-head h2,body .h2,body .about__content h2{font-size:clamp(26px,8vw,40px)}
 }
-@media(max-width:360px){.hero__acts .btn{font-size:12px;padding:0 9px}.swatch__in h3{overflow-wrap:anywhere}.promo{gap:3px}}
+@media(max-width:360px){.hero__acts .btn{font-size:12px;padding:0 9px}.swatch__in h3{overflow-wrap:anywhere}}
 body main :is(h1,h2,h3),.foot h4{font-weight:700!important;letter-spacing:-.026em!important;word-spacing:.075em}
 body main .hero h1{font-weight:800!important}
 .photo-slot{background:#eeeae4;border-radius:8px}
