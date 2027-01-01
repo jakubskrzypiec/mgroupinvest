@@ -194,9 +194,9 @@ body.hide-nav .nav{transform:translateY(-100%)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
-<link rel="stylesheet" href="wycena.css?v=20270101">
-<link rel="stylesheet" href="krem.css?v=20270101">
-<link rel="stylesheet" href="szklo.css?v=20270101">
+<link rel="stylesheet" href="wycena.css?v=20270101b">
+<link rel="stylesheet" href="krem.css?v=20270101b">
+<link rel="stylesheet" href="szklo.css?v=20270101b">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol></svg>
@@ -279,7 +279,7 @@ body.hide-nav .nav{transform:translateY(-100%)}
   <!-- REALIZATIONS -->
   <section class="real" id="realizacje">
     <div class="wrap">
-      <div class="real__head"><h2 class="real__t">Realizacje</h2><div class="real__row"><p>Wybrane wnętrza wykończone przez M-Group Invest.</p><a href="#kontakt">Zapytaj o swoje wnętrze <svg aria-hidden="true"><use href="#arr"/></svg></a></div></div>
+      <div class="real__head"><h2 class="h2">Realizacje</h2><p>Wybrane wnętrza wykończone przez M-Group Invest.</p></div>
     </div>
     <div class="kar" role="group" aria-label="Realizacje, przeciągnij w bok">
       <button type="button" class="kar__s"><span class="kar__img"><img src="img/realizacje/salon-aneks.webp" alt="Kremowa sofa, dwa okrągłe stoliki i aneks z białymi oraz drewnianymi frontami" decoding="async"></span><span class="kar__t">Salon z aneksem</span></button>
@@ -440,14 +440,6 @@ body.hide-nav .nav{transform:translateY(-100%)}
 
   });
 
-  /* REALIZATIONS: the big title rises letter by letter */
-  var rt = $('.real__t'), word = rt.textContent;
-  rt.setAttribute('aria-label', word);
-  rt.innerHTML = word.split('').map(function(l){ return '<span aria-hidden="true">' + l + '</span>'; }).join('');
-  gsap.timeline({ scrollTrigger: { trigger: rt, start: 'top 85%' } })
-    .from(rt.children, { yPercent: 115, duration: 1.1, stagger: .045, ease: 'expo.out' })
-    .from('.real__row > *', { y: 20, opacity: 0, duration: .8, stagger: .1, ease: 'expo.out' }, .45);
-
   /* headings and blocks */
   $$('.h2').forEach(function(h){ if (h.closest('.offer')) return; gsap.from(h, { y: 50, opacity: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: h, start: 'top 88%' } }); });
   gsap.from('.rv__score b', { yPercent: 40, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.rv', start: 'top 80%' } });
@@ -456,7 +448,7 @@ body.hide-nav .nav{transform:translateY(-100%)}
   gsap.from('.ct-call > *', { y: 40, opacity: 0, duration: 1, stagger: .08, ease: 'expo.out', scrollTrigger: { trigger: '.ct-call', start: 'top 90%' } });
 })();
 </script>
-<script src="wycena.js?v=20270101"></script>
-<script src="realizacje.js?v=20270101"></script>
+<script src="wycena.js?v=20270101b"></script>
+<script src="realizacje.js?v=20270101b"></script>
 </body>
 </html>
